@@ -3134,15 +3134,16 @@
       "action": "tools/blender/work/weapon-18-full-gun/action.png",
       "broadside": "tools/blender/work/weapon-18-full-gun/blade.png",
       "motion": "tools/blender/work/weapon-18-full-gun/motion.mp4",
+      "grip": "tools/blender/work/hand-fit/weapon-18-support.png",
       "emitter": "tools/blender/work/weapon-18-full-gun/emitter.png",
       "sheet": "tools/blender/work/weapon-18-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 27126,
+      "triangles": 25844,
       "draws": 4,
       "materials": 4,
       "covers": null,
-      "kib": 1159
+      "kib": 1098
     }
   },
   {
@@ -3248,7 +3249,14 @@
       "materials": 2,
       "covers": null,
       "kib": 490
-    }
+    },
+    "cuts": [
+      0.7083333333333334,
+      2.930555555555556,
+      5.152777777777778,
+      7.375,
+      9.597222222222223
+    ]
   },
   {
     "name": "Missile Launcher",
@@ -3351,7 +3359,14 @@
       "materials": 3,
       "covers": null,
       "kib": 211
-    }
+    },
+    "cuts": [
+      0.7083333333333334,
+      2.930555555555556,
+      5.152777777777778,
+      7.375,
+      9.597222222222223
+    ]
   },
   {
     "name": "Super Shotgun",
@@ -3554,7 +3569,14 @@
       "materials": 4,
       "covers": null,
       "kib": 257
-    }
+    },
+    "cuts": [
+      0.7083333333333334,
+      1.6607142857142856,
+      2.613095238095238,
+      3.5654761904761902,
+      4.517857142857142
+    ]
   },
   {
     "name": "Plasma Rifle",
@@ -3655,7 +3677,14 @@
       "materials": 3,
       "covers": null,
       "kib": 135
-    }
+    },
+    "cuts": [
+      0.7083333333333334,
+      1.6607142857142856,
+      2.613095238095238,
+      3.5654761904761902,
+      4.517857142857142
+    ]
   },
   {
     "name": "Minigun",
@@ -3756,7 +3785,14 @@
       "materials": 4,
       "covers": null,
       "kib": 120
-    }
+    },
+    "cuts": [
+      0.7083333333333334,
+      1.9903846153846154,
+      3.2724358974358974,
+      4.554487179487179,
+      5.836538461538461
+    ]
   },
   {
     "name": "BFG 9000",
@@ -3926,7 +3962,14 @@
       "materials": 4,
       "covers": null,
       "kib": 608
-    }
+    },
+    "cuts": [
+      0.7083333333333334,
+      1.5083333333333333,
+      2.3083333333333336,
+      3.108333333333334,
+      3.9083333333333337
+    ]
   },
   {
     "name": "Motocross Helmet",
