@@ -1,0 +1,19 @@
+{
+  "key": "weapon/7",
+  "lane": "full-gun",
+  "name": "Rifle",
+  "base": "rifle",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 388,
+    "draws": 2,
+    "materials": 2,
+    "covers": null,
+    "kib": 43
+  },
+  "conceptHash": "e437a5bac049406fa2aca20ef9356039af0c3e74ba097b71f38bcc83b9784695",
+  "liveHash": "09f0322417204a3bc3a8de41468adb8cd5154565eac5490fe99a8a86009d2349",
+  "length": 1.54,
+  "gunPose": "rifle",
+  "brief": "Reconstruct the cropped parts of the gun. Keep the trigger hand at origin. Muzzle +Y, top -Z, support hand on the +X side. The first assembly must carry gunPose and JSON supportPoint [x,y,z] in game coordinates."
+}

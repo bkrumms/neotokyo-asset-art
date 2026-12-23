@@ -1,0 +1,19 @@
+{
+  "key": "weapon/24",
+  "lane": "full-gun",
+  "name": "Metraid Hand Blaster",
+  "base": "arc",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1408,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 138
+  },
+  "conceptHash": "982e2024da6a7dfb815b713e2399eb6c3cec829ae30934c5d639de63aa2bd7e2",
+  "liveHash": "c6e499ecb34b5cf9397d8d001505dce2bc1854765588102261c6bd3c8bf0e47d",
+  "length": 1.5,
+  "gunPose": "blaster",
+  "brief": "Reconstruct the cropped parts of the gun. Keep the trigger hand at origin. Muzzle +Y, top -Z, support hand on the +X side. The first assembly must carry gunPose and JSON supportPoint [x,y,z] in game coordinates."
+}

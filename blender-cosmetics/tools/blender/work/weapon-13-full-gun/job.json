@@ -1,0 +1,19 @@
+{
+  "key": "weapon/13",
+  "lane": "full-gun",
+  "name": "Minigun",
+  "base": "rifle",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 2788,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 256
+  },
+  "conceptHash": "3c33e61d1292f2290e9c67ec59b40a0f8450ae2d2847cb88e5aab74a75f6db72",
+  "liveHash": "e6005b9dd437ee21a87f3849240fa6f575ccc7322b93786a2d63fa73ca727cd6",
+  "length": 2.04,
+  "gunPose": "rotary",
+  "brief": "Reconstruct the cropped parts of the gun. Keep the trigger hand at origin. Muzzle +Y, top -Z, support hand on the +X side. The first assembly must carry gunPose and JSON supportPoint [x,y,z] in game coordinates."
+}

@@ -3115,29 +3115,31 @@
     "kind": "weapon",
     "base": "cannon",
     "icon": "assets/items/neotokyo/weapon/18.png",
+    "gunPose": "gravity",
     "morph": false,
     "pack": "viewer/weapon-18.js",
     "id": "weapon-18",
-    "lane": "arsenal",
-    "blend": "tools/blender/work/weapon-18-arsenal/candidate.blend",
-    "glb": "tools/blender/work/weapon-18-arsenal/candidate.glb",
-    "design": "tools/blender/work/weapon-18-arsenal/design.py",
+    "lane": "full-gun",
+    "blend": "tools/blender/work/weapon-18-full-gun/candidate.blend",
+    "glb": "tools/blender/work/weapon-18-full-gun/candidate.glb",
+    "design": "tools/blender/work/weapon-18-full-gun/design.py",
     "images": {
-      "front": "tools/blender/work/weapon-18-arsenal/front.png",
-      "profile": "tools/blender/work/weapon-18-arsenal/profile.png",
-      "rear": "tools/blender/work/weapon-18-arsenal/rear.png",
-      "hero": "tools/blender/work/weapon-18-arsenal/hero.png",
-      "worn": "tools/blender/work/weapon-18-arsenal/worn.png",
-      "action": "tools/blender/work/weapon-18-arsenal/action.png",
-      "broadside": "tools/blender/work/weapon-18-arsenal/blade.png",
-      "sheet": "tools/blender/work/weapon-18-arsenal/sheet.jpg"
+      "front": "tools/blender/work/weapon-18-full-gun/front.png",
+      "profile": "tools/blender/work/weapon-18-full-gun/profile.png",
+      "rear": "tools/blender/work/weapon-18-full-gun/rear.png",
+      "hero": "tools/blender/work/weapon-18-full-gun/hero.png",
+      "worn": "tools/blender/work/weapon-18-full-gun/worn.png",
+      "action": "tools/blender/work/weapon-18-full-gun/action.png",
+      "broadside": "tools/blender/work/weapon-18-full-gun/blade.png",
+      "motion": "tools/blender/work/weapon-18-full-gun/motion.mp4",
+      "sheet": "tools/blender/work/weapon-18-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 19264,
-      "draws": 3,
-      "materials": 3,
+      "triangles": 23160,
+      "draws": 4,
+      "materials": 4,
       "covers": null,
-      "kib": 759
+      "kib": 919
     }
   },
   {
@@ -3247,29 +3249,31 @@
     "kind": "weapon",
     "base": "cannon",
     "icon": "assets/items/neotokyo/weapon/12.png",
+    "gunPose": "launcher",
     "morph": false,
     "pack": "viewer/weapon-12.js",
     "id": "weapon-12",
-    "lane": "arsenal",
-    "blend": "tools/blender/work/weapon-12-arsenal/candidate.blend",
-    "glb": "tools/blender/work/weapon-12-arsenal/candidate.glb",
-    "design": "tools/blender/work/weapon-12-arsenal/design.py",
+    "lane": "full-gun",
+    "blend": "tools/blender/work/weapon-12-full-gun/candidate.blend",
+    "glb": "tools/blender/work/weapon-12-full-gun/candidate.glb",
+    "design": "tools/blender/work/weapon-12-full-gun/design.py",
     "images": {
-      "front": "tools/blender/work/weapon-12-arsenal/front.png",
-      "profile": "tools/blender/work/weapon-12-arsenal/profile.png",
-      "rear": "tools/blender/work/weapon-12-arsenal/rear.png",
-      "hero": "tools/blender/work/weapon-12-arsenal/hero.png",
-      "worn": "tools/blender/work/weapon-12-arsenal/worn.png",
-      "action": "tools/blender/work/weapon-12-arsenal/action.png",
-      "broadside": "tools/blender/work/weapon-12-arsenal/blade.png",
-      "sheet": "tools/blender/work/weapon-12-arsenal/sheet.jpg"
+      "front": "tools/blender/work/weapon-12-full-gun/front.png",
+      "profile": "tools/blender/work/weapon-12-full-gun/profile.png",
+      "rear": "tools/blender/work/weapon-12-full-gun/rear.png",
+      "hero": "tools/blender/work/weapon-12-full-gun/hero.png",
+      "worn": "tools/blender/work/weapon-12-full-gun/worn.png",
+      "action": "tools/blender/work/weapon-12-full-gun/action.png",
+      "broadside": "tools/blender/work/weapon-12-full-gun/blade.png",
+      "motion": "tools/blender/work/weapon-12-full-gun/motion.mp4",
+      "sheet": "tools/blender/work/weapon-12-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 7388,
-      "draws": 3,
-      "materials": 3,
+      "triangles": 7746,
+      "draws": 4,
+      "materials": 4,
       "covers": null,
-      "kib": 329
+      "kib": 350
     }
   },
   {
@@ -3345,29 +3349,31 @@
     "kind": "weapon",
     "base": "rifle",
     "icon": "assets/items/neotokyo/weapon/14.png",
+    "gunPose": "shotgun",
     "morph": false,
     "pack": "viewer/weapon-14.js",
     "id": "weapon-14",
-    "lane": "arsenal",
-    "blend": "tools/blender/work/weapon-14-arsenal/candidate.blend",
-    "glb": "tools/blender/work/weapon-14-arsenal/candidate.glb",
-    "design": "tools/blender/work/weapon-14-arsenal/design.py",
+    "lane": "full-gun",
+    "blend": "tools/blender/work/weapon-14-full-gun/candidate.blend",
+    "glb": "tools/blender/work/weapon-14-full-gun/candidate.glb",
+    "design": "tools/blender/work/weapon-14-full-gun/design.py",
     "images": {
-      "front": "tools/blender/work/weapon-14-arsenal/front.png",
-      "profile": "tools/blender/work/weapon-14-arsenal/profile.png",
-      "rear": "tools/blender/work/weapon-14-arsenal/rear.png",
-      "hero": "tools/blender/work/weapon-14-arsenal/hero.png",
-      "worn": "tools/blender/work/weapon-14-arsenal/worn.png",
-      "action": "tools/blender/work/weapon-14-arsenal/action.png",
-      "broadside": "tools/blender/work/weapon-14-arsenal/blade.png",
-      "sheet": "tools/blender/work/weapon-14-arsenal/sheet.jpg"
+      "front": "tools/blender/work/weapon-14-full-gun/front.png",
+      "profile": "tools/blender/work/weapon-14-full-gun/profile.png",
+      "rear": "tools/blender/work/weapon-14-full-gun/rear.png",
+      "hero": "tools/blender/work/weapon-14-full-gun/hero.png",
+      "worn": "tools/blender/work/weapon-14-full-gun/worn.png",
+      "action": "tools/blender/work/weapon-14-full-gun/action.png",
+      "broadside": "tools/blender/work/weapon-14-full-gun/blade.png",
+      "motion": "tools/blender/work/weapon-14-full-gun/motion.mp4",
+      "sheet": "tools/blender/work/weapon-14-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 5936,
+      "triangles": 10312,
       "draws": 3,
       "materials": 3,
       "covers": null,
-      "kib": 292
+      "kib": 478
     }
   },
   {
@@ -3391,6 +3397,7 @@
       "worn": "tools/blender/work/weapon-1-arsenal/worn.png",
       "action": "tools/blender/work/weapon-1-arsenal/action.png",
       "broadside": "tools/blender/work/weapon-1-arsenal/blade.png",
+      "motion": "tools/blender/work/weapon-1-arsenal/motion.mp4",
       "sheet": "tools/blender/work/weapon-1-arsenal/sheet.jpg"
     },
     "stats": {
@@ -3442,29 +3449,31 @@
     "kind": "weapon",
     "base": "rifle",
     "icon": "assets/items/neotokyo/weapon/7.png",
+    "gunPose": "rifle",
     "morph": false,
     "pack": "viewer/weapon-7.js",
     "id": "weapon-7",
-    "lane": "arsenal",
-    "blend": "tools/blender/work/weapon-7-arsenal/candidate.blend",
-    "glb": "tools/blender/work/weapon-7-arsenal/candidate.glb",
-    "design": "tools/blender/work/weapon-7-arsenal/design.py",
+    "lane": "full-gun",
+    "blend": "tools/blender/work/weapon-7-full-gun/candidate.blend",
+    "glb": "tools/blender/work/weapon-7-full-gun/candidate.glb",
+    "design": "tools/blender/work/weapon-7-full-gun/design.py",
     "images": {
-      "front": "tools/blender/work/weapon-7-arsenal/front.png",
-      "profile": "tools/blender/work/weapon-7-arsenal/profile.png",
-      "rear": "tools/blender/work/weapon-7-arsenal/rear.png",
-      "hero": "tools/blender/work/weapon-7-arsenal/hero.png",
-      "worn": "tools/blender/work/weapon-7-arsenal/worn.png",
-      "action": "tools/blender/work/weapon-7-arsenal/action.png",
-      "broadside": "tools/blender/work/weapon-7-arsenal/blade.png",
-      "sheet": "tools/blender/work/weapon-7-arsenal/sheet.jpg"
+      "front": "tools/blender/work/weapon-7-full-gun/front.png",
+      "profile": "tools/blender/work/weapon-7-full-gun/profile.png",
+      "rear": "tools/blender/work/weapon-7-full-gun/rear.png",
+      "hero": "tools/blender/work/weapon-7-full-gun/hero.png",
+      "worn": "tools/blender/work/weapon-7-full-gun/worn.png",
+      "action": "tools/blender/work/weapon-7-full-gun/action.png",
+      "broadside": "tools/blender/work/weapon-7-full-gun/blade.png",
+      "motion": "tools/blender/work/weapon-7-full-gun/motion.mp4",
+      "sheet": "tools/blender/work/weapon-7-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 6336,
+      "triangles": 7112,
       "draws": 3,
       "materials": 3,
       "covers": null,
-      "kib": 305
+      "kib": 342
     }
   },
   {
@@ -3488,6 +3497,7 @@
       "worn": "tools/blender/work/weapon-4-arsenal/worn.png",
       "action": "tools/blender/work/weapon-4-arsenal/action.png",
       "broadside": "tools/blender/work/weapon-4-arsenal/blade.png",
+      "motion": "tools/blender/work/weapon-4-arsenal/motion.mp4",
       "sheet": "tools/blender/work/weapon-4-arsenal/sheet.jpg"
     },
     "stats": {
@@ -3538,29 +3548,31 @@
     "kind": "weapon",
     "base": "rifle",
     "icon": "assets/items/neotokyo/weapon/10.png",
+    "gunPose": "rifle",
     "morph": false,
     "pack": "viewer/weapon-10.js",
     "id": "weapon-10",
-    "lane": "arsenal",
-    "blend": "tools/blender/work/weapon-10-arsenal/candidate.blend",
-    "glb": "tools/blender/work/weapon-10-arsenal/candidate.glb",
-    "design": "tools/blender/work/weapon-10-arsenal/design.py",
+    "lane": "full-gun",
+    "blend": "tools/blender/work/weapon-10-full-gun/candidate.blend",
+    "glb": "tools/blender/work/weapon-10-full-gun/candidate.glb",
+    "design": "tools/blender/work/weapon-10-full-gun/design.py",
     "images": {
-      "front": "tools/blender/work/weapon-10-arsenal/front.png",
-      "profile": "tools/blender/work/weapon-10-arsenal/profile.png",
-      "rear": "tools/blender/work/weapon-10-arsenal/rear.png",
-      "hero": "tools/blender/work/weapon-10-arsenal/hero.png",
-      "worn": "tools/blender/work/weapon-10-arsenal/worn.png",
-      "action": "tools/blender/work/weapon-10-arsenal/action.png",
-      "broadside": "tools/blender/work/weapon-10-arsenal/blade.png",
-      "sheet": "tools/blender/work/weapon-10-arsenal/sheet.jpg"
+      "front": "tools/blender/work/weapon-10-full-gun/front.png",
+      "profile": "tools/blender/work/weapon-10-full-gun/profile.png",
+      "rear": "tools/blender/work/weapon-10-full-gun/rear.png",
+      "hero": "tools/blender/work/weapon-10-full-gun/hero.png",
+      "worn": "tools/blender/work/weapon-10-full-gun/worn.png",
+      "action": "tools/blender/work/weapon-10-full-gun/action.png",
+      "broadside": "tools/blender/work/weapon-10-full-gun/blade.png",
+      "motion": "tools/blender/work/weapon-10-full-gun/motion.mp4",
+      "sheet": "tools/blender/work/weapon-10-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 5156,
-      "draws": 4,
-      "materials": 4,
+      "triangles": 6876,
+      "draws": 3,
+      "materials": 3,
       "covers": null,
-      "kib": 252
+      "kib": 311
     }
   },
   {
@@ -3584,6 +3596,7 @@
       "worn": "tools/blender/work/weapon-6-arsenal/worn.png",
       "action": "tools/blender/work/weapon-6-arsenal/action.png",
       "broadside": "tools/blender/work/weapon-6-arsenal/blade.png",
+      "motion": "tools/blender/work/weapon-6-arsenal/motion.mp4",
       "sheet": "tools/blender/work/weapon-6-arsenal/sheet.jpg"
     },
     "stats": {
@@ -3634,29 +3647,31 @@
     "kind": "weapon",
     "base": "rifle",
     "icon": "assets/items/neotokyo/weapon/13.png",
+    "gunPose": "rotary",
     "morph": false,
     "pack": "viewer/weapon-13.js",
     "id": "weapon-13",
-    "lane": "arsenal",
-    "blend": "tools/blender/work/weapon-13-arsenal/candidate.blend",
-    "glb": "tools/blender/work/weapon-13-arsenal/candidate.glb",
-    "design": "tools/blender/work/weapon-13-arsenal/design.py",
+    "lane": "full-gun",
+    "blend": "tools/blender/work/weapon-13-full-gun/candidate.blend",
+    "glb": "tools/blender/work/weapon-13-full-gun/candidate.glb",
+    "design": "tools/blender/work/weapon-13-full-gun/design.py",
     "images": {
-      "front": "tools/blender/work/weapon-13-arsenal/front.png",
-      "profile": "tools/blender/work/weapon-13-arsenal/profile.png",
-      "rear": "tools/blender/work/weapon-13-arsenal/rear.png",
-      "hero": "tools/blender/work/weapon-13-arsenal/hero.png",
-      "worn": "tools/blender/work/weapon-13-arsenal/worn.png",
-      "action": "tools/blender/work/weapon-13-arsenal/action.png",
-      "broadside": "tools/blender/work/weapon-13-arsenal/blade.png",
-      "sheet": "tools/blender/work/weapon-13-arsenal/sheet.jpg"
+      "front": "tools/blender/work/weapon-13-full-gun/front.png",
+      "profile": "tools/blender/work/weapon-13-full-gun/profile.png",
+      "rear": "tools/blender/work/weapon-13-full-gun/rear.png",
+      "hero": "tools/blender/work/weapon-13-full-gun/hero.png",
+      "worn": "tools/blender/work/weapon-13-full-gun/worn.png",
+      "action": "tools/blender/work/weapon-13-full-gun/action.png",
+      "broadside": "tools/blender/work/weapon-13-full-gun/blade.png",
+      "motion": "tools/blender/work/weapon-13-full-gun/motion.mp4",
+      "sheet": "tools/blender/work/weapon-13-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 6248,
+      "triangles": 10620,
       "draws": 3,
       "materials": 3,
       "covers": null,
-      "kib": 267
+      "kib": 454
     }
   },
   {
@@ -3680,6 +3695,7 @@
       "worn": "tools/blender/work/weapon-11-arsenal/worn.png",
       "action": "tools/blender/work/weapon-11-arsenal/action.png",
       "broadside": "tools/blender/work/weapon-11-arsenal/blade.png",
+      "motion": "tools/blender/work/weapon-11-arsenal/motion.mp4",
       "sheet": "tools/blender/work/weapon-11-arsenal/sheet.jpg"
     },
     "stats": {
@@ -3730,29 +3746,31 @@
     "kind": "weapon",
     "base": "arc",
     "icon": "assets/items/neotokyo/weapon/22.png",
+    "gunPose": "bfg",
     "morph": false,
     "pack": "viewer/weapon-22.js",
     "id": "weapon-22",
-    "lane": "arsenal",
-    "blend": "tools/blender/work/weapon-22-arsenal/candidate.blend",
-    "glb": "tools/blender/work/weapon-22-arsenal/candidate.glb",
-    "design": "tools/blender/work/weapon-22-arsenal/design.py",
+    "lane": "full-gun",
+    "blend": "tools/blender/work/weapon-22-full-gun/candidate.blend",
+    "glb": "tools/blender/work/weapon-22-full-gun/candidate.glb",
+    "design": "tools/blender/work/weapon-22-full-gun/design.py",
     "images": {
-      "front": "tools/blender/work/weapon-22-arsenal/front.png",
-      "profile": "tools/blender/work/weapon-22-arsenal/profile.png",
-      "rear": "tools/blender/work/weapon-22-arsenal/rear.png",
-      "hero": "tools/blender/work/weapon-22-arsenal/hero.png",
-      "worn": "tools/blender/work/weapon-22-arsenal/worn.png",
-      "action": "tools/blender/work/weapon-22-arsenal/action.png",
-      "broadside": "tools/blender/work/weapon-22-arsenal/blade.png",
-      "sheet": "tools/blender/work/weapon-22-arsenal/sheet.jpg"
+      "front": "tools/blender/work/weapon-22-full-gun/front.png",
+      "profile": "tools/blender/work/weapon-22-full-gun/profile.png",
+      "rear": "tools/blender/work/weapon-22-full-gun/rear.png",
+      "hero": "tools/blender/work/weapon-22-full-gun/hero.png",
+      "worn": "tools/blender/work/weapon-22-full-gun/worn.png",
+      "action": "tools/blender/work/weapon-22-full-gun/action.png",
+      "broadside": "tools/blender/work/weapon-22-full-gun/blade.png",
+      "motion": "tools/blender/work/weapon-22-full-gun/motion.mp4",
+      "sheet": "tools/blender/work/weapon-22-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 5292,
+      "triangles": 8700,
       "draws": 3,
       "materials": 3,
       "covers": null,
-      "kib": 249
+      "kib": 404
     }
   },
   {
@@ -3828,29 +3846,31 @@
     "kind": "weapon",
     "base": "arc",
     "icon": "assets/items/neotokyo/weapon/24.png",
+    "gunPose": "blaster",
     "morph": false,
     "pack": "viewer/weapon-24.js",
     "id": "weapon-24",
-    "lane": "arsenal",
-    "blend": "tools/blender/work/weapon-24-arsenal/candidate.blend",
-    "glb": "tools/blender/work/weapon-24-arsenal/candidate.glb",
-    "design": "tools/blender/work/weapon-24-arsenal/design.py",
+    "lane": "full-gun",
+    "blend": "tools/blender/work/weapon-24-full-gun/candidate.blend",
+    "glb": "tools/blender/work/weapon-24-full-gun/candidate.glb",
+    "design": "tools/blender/work/weapon-24-full-gun/design.py",
     "images": {
-      "front": "tools/blender/work/weapon-24-arsenal/front.png",
-      "profile": "tools/blender/work/weapon-24-arsenal/profile.png",
-      "rear": "tools/blender/work/weapon-24-arsenal/rear.png",
-      "hero": "tools/blender/work/weapon-24-arsenal/hero.png",
-      "worn": "tools/blender/work/weapon-24-arsenal/worn.png",
-      "action": "tools/blender/work/weapon-24-arsenal/action.png",
-      "broadside": "tools/blender/work/weapon-24-arsenal/blade.png",
-      "sheet": "tools/blender/work/weapon-24-arsenal/sheet.jpg"
+      "front": "tools/blender/work/weapon-24-full-gun/front.png",
+      "profile": "tools/blender/work/weapon-24-full-gun/profile.png",
+      "rear": "tools/blender/work/weapon-24-full-gun/rear.png",
+      "hero": "tools/blender/work/weapon-24-full-gun/hero.png",
+      "worn": "tools/blender/work/weapon-24-full-gun/worn.png",
+      "action": "tools/blender/work/weapon-24-full-gun/action.png",
+      "broadside": "tools/blender/work/weapon-24-full-gun/blade.png",
+      "motion": "tools/blender/work/weapon-24-full-gun/motion.mp4",
+      "sheet": "tools/blender/work/weapon-24-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 4568,
-      "draws": 2,
-      "materials": 2,
+      "triangles": 8168,
+      "draws": 3,
+      "materials": 3,
       "covers": null,
-      "kib": 191
+      "kib": 354
     }
   },
   {

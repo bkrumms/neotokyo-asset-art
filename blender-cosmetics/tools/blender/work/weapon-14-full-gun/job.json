@@ -1,0 +1,19 @@
+{
+  "key": "weapon/14",
+  "lane": "full-gun",
+  "name": "Super Shotgun",
+  "base": "rifle",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 404,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 44
+  },
+  "conceptHash": "990019f4f7f329db7980b5a93ec48bdda047ca4ea483d284777bdc0cf2094cb7",
+  "liveHash": "0439487eb66d624854efd411e6c6315c876fb359919abf60c0ccf47955f4ba72",
+  "length": 1.67,
+  "gunPose": "shotgun",
+  "brief": "Reconstruct the cropped parts of the gun. Keep the trigger hand at origin. Muzzle +Y, top -Z, support hand on the +X side. The first assembly must carry gunPose and JSON supportPoint [x,y,z] in game coordinates."
+}
