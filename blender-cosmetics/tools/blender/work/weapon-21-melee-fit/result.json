@@ -1,0 +1,44 @@
+{
+  "technical": {
+    "triangles": 2536,
+    "draws": 4,
+    "materials": 4,
+    "covers": null,
+    "kib": 120
+  },
+  "signature": {
+    "inputs": {
+      "job.json": "d1b765944a26502ba483492c486d00f804e76e55262e18400c6598b2a4f65729",
+      "source.png": "87d35b524ca052f1bc4b08c31c52e95d79ba149ab29d3e90473c5e411baa42b9",
+      "sheet.jpg": "465d84bd7eddf2f553c641a2ee45c437937646a213c84930d335bb33bc3d0b26",
+      "design.py": "e969ce6858f572712f9649373c22eedb1b48f942d66fee31fa951bedbff96188",
+      "candidate.blend": "b222341beaa8fc6e59de86c16e304aeba8a843900bb73dbad1793112e17a5141",
+      "candidate.glb": "809ee2f19b5fe5381c02cc10d4f5af4a56548bbe1edc18a3133efbdba3d8eece",
+      "front.png": "2c33fb7d48accec256ed26d7f355617843e9317497528a6a666e03d15cc80409",
+      "profile.png": "f07e3255add9687444e55bfe158931047038e3306b3292bfd274a2c93f7a250a",
+      "rear.png": "900b3e3284e5af277d864deee950e054f09220bed8695bd59db2700403cd7a6c",
+      "hero.png": "2da944bed85a1700a39674066fde5f8b32d84add7d3b00efcec993fda489f91d",
+      "before.png": "ace01dac244b1ccfc42a220f3573d48765bf12fb5e61aeec88e0fb5a21a1569e",
+      "worn.png": "3cc56e53bd2d5bbd19a909e79cfdb9519c5ab910dd185b9710372a61177c8650",
+      "back.png": "cb4cdc54e60f19fd11f7c25cc9c9f3cdffd5144f499fcd75c793b6eb08e7ebbb",
+      "town-before.png": "3a33ebb722beb2448aae3902e38fbbb6d71d255eb2634f1785e84dcacfd82f70",
+      "town.png": "7363ea93c00ea0c98dbe13568acdd1d9b31fe0c5d1f366c38643cd395f9668e4",
+      "action.png": "2c1698afa17a8faed18424ec428f26878fe51c10af3f32b4c71ad98f7cb70326",
+      "action2.png": "2ec5108b6a5274b9a6bb63d8daaaa80e7fc1b9f7a64e72a219b2869f0046e8cf",
+      "action3.png": "1630212891e81e3bb7efdd4cface2bbc4d53077098ff3561ea809d88e6179b26",
+      "blade.png": "5483fcea83af5a80aa55cd852ee7d63d771ea2cc82b5e47ee3efe775aea9edae",
+      "review.html": "4ab3d3ef3167dd48d09a2e758ce043cea599344bc99f60c19dcb94dcbb886ed8",
+      "../weapon-21-arsenal/design.py": "bcb3adf2beadbc37077ad9f7d40581309234ee44b745cb0130323201d8c9e91a"
+    },
+    "helpers": {
+      "flow/bench.py": "c7a15856f189fe81d781ca4138c6ae544a7af9f0c855bbde190d5107a624ce95",
+      "kitx.py": "984b91d899cff8f49c108ead01b76c168d74822d484e46eb0ebc017d97b462e9",
+      "build_rook.py": "c7d6d26a51419cefb7da3685332b298f1db76b3e48771b43c209f5cb9e95f7e9",
+      "weapons.py": "66b489c845c211743ee4c0e4818e6b341652e088b9f9bac8b23cd471f2e49286",
+      "concepts/cloth-52/build.py": "4e953d36df3a306803bba895ba9fd75f1eb45629cc87b7c176b4f11e5e6e772e"
+    }
+  },
+  "review": true,
+  "broadside": true,
+  "cuts": 3
+}

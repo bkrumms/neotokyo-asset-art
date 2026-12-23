@@ -1,0 +1,23 @@
+{
+  "key": "weapon/19-0",
+  "lane": "melee-fit",
+  "name": "Golden Hilt Red Light Saber",
+  "base": "greatsword",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 728,
+    "draws": 2,
+    "materials": 2,
+    "covers": null,
+    "kib": 31
+  },
+  "conceptHash": "1c7d344d55e53f8fd52e30ed1dc555b21e5bf46f8d26fff07a7b255608e367c0",
+  "liveHash": "0d3915d6c66c9c73cd10c9a12e4dd20ddde87794b200cf3fc6a539e41855cf79",
+  "melee": {
+    "guard": 0.53,
+    "tip": 1.62,
+    "factor": 1.4,
+    "style": "red"
+  },
+  "geometrySource": "weapon-19-0-arsenal"
+}

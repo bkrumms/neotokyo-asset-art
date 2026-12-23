@@ -1,0 +1,23 @@
+{
+  "key": "weapon/23-0",
+  "lane": "melee-fit",
+  "name": "Buster Sword",
+  "base": "greatsword",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 708,
+    "draws": 5,
+    "materials": 5,
+    "covers": null,
+    "kib": 95
+  },
+  "conceptHash": "87a3ad9f1a85b7b432e155b584337f025a293f4138f16d8bb51e2380deb16c5f",
+  "liveHash": "4505252cae8782bd4bc5244178f534f46af7002edac596d5bb877eb45b8cd151",
+  "melee": {
+    "guard": 0.526,
+    "tip": 1.74,
+    "factor": 1.5,
+    "style": "buster"
+  },
+  "geometrySource": "weapon-23-0-arsenal"
+}

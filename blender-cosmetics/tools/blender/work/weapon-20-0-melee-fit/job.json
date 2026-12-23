@@ -1,0 +1,24 @@
+{
+  "key": "weapon/20-0",
+  "lane": "melee-fit",
+  "name": "Sword of Masters",
+  "base": "colossus",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 598,
+    "draws": 4,
+    "materials": 4,
+    "covers": null,
+    "kib": 80
+  },
+  "conceptHash": "72ee7467e78369e7f1cd67b4efaf9548d3b3c0fa5bedbaabdcdbd5d8f9dc5fe8",
+  "liveHash": "66a81c22567225201d62261681dca303226a3b880a63de02840d10b5625bbefb",
+  "melee": {
+    "guard": 0.55,
+    "tip": 1.61,
+    "factor": 1.4,
+    "style": "master",
+    "shorten": 0.2
+  },
+  "geometrySource": "weapon-20-0-arsenal"
+}

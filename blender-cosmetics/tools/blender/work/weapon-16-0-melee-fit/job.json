@@ -1,0 +1,23 @@
+{
+  "key": "weapon/16-0",
+  "lane": "melee-fit",
+  "name": "Light Saber",
+  "base": "blade",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1220,
+    "draws": 2,
+    "materials": 2,
+    "covers": null,
+    "kib": 51
+  },
+  "conceptHash": "6796eca7f08824eec540113b05dddf8c1d9204881f80dc01845169a71fcd8ccf",
+  "liveHash": "c08ae1b273bc695aa9f52533e06ce36aa85cce98b9d1393d8501a020e5ae978d",
+  "melee": {
+    "guard": 0.22,
+    "tip": 1.31,
+    "factor": 1.4,
+    "style": "light"
+  },
+  "geometrySource": "weapon-16-0-arsenal"
+}

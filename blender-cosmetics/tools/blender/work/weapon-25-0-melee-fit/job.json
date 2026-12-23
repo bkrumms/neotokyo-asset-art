@@ -1,0 +1,23 @@
+{
+  "key": "weapon/25-0",
+  "lane": "melee-fit",
+  "name": "Blades of Chaos",
+  "base": "colossus",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1000,
+    "draws": 4,
+    "materials": 4,
+    "covers": null,
+    "kib": 111
+  },
+  "conceptHash": "7260f6ec8cea26baeef9ba0c12abadaa88d0b0829c574103b568087cde903ded",
+  "liveHash": "9aba7255b2056d9a89b103f0540e4fbae094f55f927cce35bd91438cf1710df9",
+  "melee": {
+    "guard": 0.22,
+    "tip": 1.575,
+    "factor": 1.3,
+    "style": "hook"
+  },
+  "geometrySource": "weapon-25-0-arsenal"
+}
