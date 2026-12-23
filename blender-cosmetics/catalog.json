@@ -3103,11 +3103,11 @@
       "sheet": "tools/blender/work/weapon-23-0-melee-fit/sheet.jpg"
     },
     "stats": {
-      "triangles": 12880,
+      "triangles": 12906,
       "draws": 4,
       "materials": 4,
       "covers": null,
-      "kib": 604
+      "kib": 606
     }
   },
   {
