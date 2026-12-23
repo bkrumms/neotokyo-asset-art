@@ -1,0 +1,17 @@
+{
+  "key": "helm/50",
+  "lane": "astra-xhigh",
+  "name": "Obsidian Breather",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5518,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 229
+  },
+  "conceptHash": "3d1307116aaaece1c00e317b5895baae8b8b631ae78a8f8d34916e5db2357726",
+  "liveHash": "67ea5220aa6844aedcd1dfc5848a02eb453fb0d4a885c7c45b6042ab7dc28780",
+  "brief": "Obsidian hood with deep burgundy-black stepped brow, small twin burning red recessed lenses, smooth dark segmented high crown and long flaring side and back skirts. Keep the exaggerated long angular respirator projecting FORWARD, faceted charcoal cheek facets and dark horizontal grille on its sharply triangular tip. Match icon silhouette and offset eye level."
+}

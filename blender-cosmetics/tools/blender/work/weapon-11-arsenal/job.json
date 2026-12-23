@@ -1,0 +1,18 @@
+{
+  "key": "weapon/11",
+  "lane": "arsenal",
+  "name": "50 Cal Magnum",
+  "base": "pistol",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 468,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 48
+  },
+  "conceptHash": "cacb06bb6f926a3ca086de61619282253ff180bed09b1732e7965d5e6b33cb4c",
+  "liveHash": "8439e30a6706431e8db8963006366764554aff8d66d6b4ae68364e962c2367de",
+  "length": 0.76,
+  "brief": "Target 0.76 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

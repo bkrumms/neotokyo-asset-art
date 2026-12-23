@@ -1,0 +1,16 @@
+{
+  "key": "helm/9",
+  "lane": "sol-xhigh",
+  "name": "Iron Greathelm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3040,
+    "draws": 2,
+    "materials": 2,
+    "covers": "head",
+    "kib": 110
+  },
+  "conceptHash": "76362b5f4d0c705f6567f90f30abba4eac6ccd400fc5bb7daf3ac6e99a01fb21",
+  "liveHash": "36696d9bf82f170348477d8f59d4390310dda0dcba1b0663dd180fc672fddcf5"
+}

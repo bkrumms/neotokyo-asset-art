@@ -1,0 +1,18 @@
+{
+  "key": "weapon/4",
+  "lane": "arsenal",
+  "name": "Taser",
+  "base": "pistol",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1212,
+    "draws": 5,
+    "materials": 5,
+    "covers": null,
+    "kib": 128
+  },
+  "conceptHash": "72ec18fd3de0828f588f7dfa0dec1feb52a293de50a6128ec9fcb39f310a8fe4",
+  "liveHash": "d73bf28f420a3aa012c33ef0d6c4dcdfb19aa5214ab3097d0810ffb9bba61a75",
+  "length": 0.69,
+  "brief": "Target 0.69 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

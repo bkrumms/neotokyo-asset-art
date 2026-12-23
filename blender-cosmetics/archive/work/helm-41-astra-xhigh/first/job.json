@@ -1,0 +1,17 @@
+{
+  "key": "helm/41",
+  "lane": "astra-xhigh",
+  "name": "Brass Automaton",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5994,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 228
+  },
+  "conceptHash": "0d176365169b38326887c88face53e22cb25dac29fddf52d8ebd0cd4a734794e",
+  "liveHash": "15a57573b14ce0add47c94854c2aa1468d96c77208de754fdfef155bbbfc6e51",
+  "brief": "Steampunk brass automaton mask. Warm polished gold with dark bronze seams, arched forehead bands stepping down to distinctly tall BOX-shaped jaw with long vertical raised brass flutes. Turquoise tubular protruding goggles with thick steel rings and blue multi-ring earpieces. Cut away sides and flat angular lower terminus."
+}

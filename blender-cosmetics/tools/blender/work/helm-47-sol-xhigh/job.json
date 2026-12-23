@@ -1,0 +1,16 @@
+{
+  "key": "helm/47",
+  "lane": "sol-xhigh",
+  "name": "Pixel Punk Shades",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 600,
+    "draws": 1,
+    "materials": 1,
+    "covers": "head",
+    "kib": 43
+  },
+  "conceptHash": "2da116219c1bb003d1f127e2c799b9caeb693b3303279fce846af5d55e2630f8",
+  "liveHash": "d982992e884cb7a2b58a448379579e2f10f8f4cd6c6ce0f2e15fd2bd593b0e03"
+}

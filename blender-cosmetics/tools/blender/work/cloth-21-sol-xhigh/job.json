@@ -1,0 +1,16 @@
+{
+  "key": "cloth/21",
+  "lane": "sol-xhigh",
+  "name": "Teal Sash Kimono",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7842,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 416
+  },
+  "conceptHash": "a26b8313653948717578aed80691dd349e9b008b2ee56b63c247dd19387ee66e",
+  "liveHash": "9c9ddfe20aa5b92042b9599aff2249e63f9c62a546258a3ef6afbdfe9c4eb7d9"
+}

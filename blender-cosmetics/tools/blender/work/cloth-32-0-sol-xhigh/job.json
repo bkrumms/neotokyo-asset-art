@@ -1,0 +1,16 @@
+{
+  "key": "cloth/32-0",
+  "lane": "sol-xhigh",
+  "name": "Cyborg Half-Frame",
+  "base": "aegis",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 10505,
+    "draws": 5,
+    "materials": 5,
+    "covers": "torso",
+    "kib": 562
+  },
+  "conceptHash": "485a495cbc69369579be6df75f13872a4792e6062785fe10bf866f1c7348633d",
+  "liveHash": "a035e5838f55955e48bd531903f3f537048eb2251a47c9c834b39e7ee93e83eb"
+}

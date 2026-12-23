@@ -1,0 +1,16 @@
+{
+  "key": "cloth/13",
+  "lane": "sol-xhigh",
+  "name": "Tangerine Ringer Tee",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4390,
+    "draws": 1,
+    "materials": 1,
+    "covers": "torso",
+    "kib": 224
+  },
+  "conceptHash": "583c214d678a77591a9cbe9510e37688e6a7859d416b45e7b47e5c1a4d698280",
+  "liveHash": "01ba35dc9668b9d508b264f2b5a0ad42c6e3299182b684423c8abcdc0833f0ec"
+}

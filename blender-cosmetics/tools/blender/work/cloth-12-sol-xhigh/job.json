@@ -1,0 +1,16 @@
+{
+  "key": "cloth/12",
+  "lane": "sol-xhigh",
+  "name": "PUNK Graffiti Tee",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4886,
+    "draws": 1,
+    "materials": 1,
+    "covers": "torso",
+    "kib": 269
+  },
+  "conceptHash": "681b5a5cabad5d2ee36008bd745ba154366bbbdae4f97916ef96fe267367b2fb",
+  "liveHash": "5413ba0045cf140ac12e1ce9580bcb6928f3cc273387fc426f966be6b78be405"
+}

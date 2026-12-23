@@ -1,0 +1,18 @@
+{
+  "key": "weapon/18",
+  "lane": "arsenal",
+  "name": "Minigun",
+  "base": "cannon",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4928,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 460
+  },
+  "conceptHash": "4ef8e1306e6094ba2a0b41205ca43802a7f259e40c93495f2b7a9373e28d30ec",
+  "liveHash": "fa4843b83632970d0d6b6206830c1e57670802e0ef04a1dffc7a233904b68f46",
+  "length": 1.51,
+  "brief": "Target 1.51 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

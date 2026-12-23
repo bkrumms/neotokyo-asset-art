@@ -1,0 +1,16 @@
+{
+  "key": "helm/31",
+  "lane": "sol-xhigh",
+  "name": "Furnace Crown",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6578,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 286
+  },
+  "conceptHash": "aa2ecca57bc33bd62667b66cc68e5756af07142bf4c2387d765f324c276bfbb8",
+  "liveHash": "df9ed7764f1f0c8a51766fddbaeb63463c2a62297d32481a9401fb685b6c90de"
+}

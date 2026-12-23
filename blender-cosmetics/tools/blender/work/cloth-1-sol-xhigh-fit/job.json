@@ -1,0 +1,16 @@
+{
+  "key": "cloth/1",
+  "lane": "sol-xhigh-fit",
+  "name": "Circuit Breastplate",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7289,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 368
+  },
+  "conceptHash": "283c464906662b860d9c72cd5921c264b0ffb1d864121a330f27bcc7e51fb2cb",
+  "liveHash": "535ad90615ac1342c96cf4fba0374207a4391057ddfc221d32b99d07c7111bff"
+}

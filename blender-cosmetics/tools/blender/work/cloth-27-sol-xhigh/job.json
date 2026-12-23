@@ -1,0 +1,16 @@
+{
+  "key": "cloth/27",
+  "lane": "sol-xhigh",
+  "name": "Iridescent Hood Vest",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5890,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 326
+  },
+  "conceptHash": "fefb60bffa7a5dce636bbde4b3b2145370244b0a83d81f3f2f94ca6abe14b42d",
+  "liveHash": "bd7bda3a121a19f57440de4ee3a67c6b6a14fbc3e9a2631b3fdee6a5d5799c0b"
+}

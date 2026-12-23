@@ -1,0 +1,16 @@
+{
+  "key": "cloth/24",
+  "lane": "sol-xhigh",
+  "name": "Split Reactor Rig",
+  "base": "aegis",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 15477,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 830
+  },
+  "conceptHash": "69501cc4d112ee6b9ec2bb1bb99e71686b8460c81dbf5d92d8c020f7cec24534",
+  "liveHash": "b56a7989550e0cfad6ec493cec0c7ddd75ead88c212bb7b253952d10e08fba81"
+}

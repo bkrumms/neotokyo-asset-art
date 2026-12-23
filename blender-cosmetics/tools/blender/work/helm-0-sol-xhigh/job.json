@@ -1,0 +1,16 @@
+{
+  "key": "helm/0",
+  "lane": "sol-xhigh",
+  "name": "Teal Sweep Comms",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5045,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 214
+  },
+  "conceptHash": "d6490660ee5e845d824eb30f4c3527f6576cc730d454773bf312f4dd4f4ecfbd",
+  "liveHash": "6c7de9ee9b4add26ef5cb3eb83a6710fb0a27687fab27e617481db1a5601cae5"
+}

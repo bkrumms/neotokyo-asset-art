@@ -1,0 +1,16 @@
+{
+  "key": "cloth/0",
+  "lane": "sol-xhigh",
+  "name": "Courier Bandolier",
+  "base": "vest",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5204,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 271
+  },
+  "conceptHash": "c29b225ee18386633bdbb5d00cbde6a065efbfc83c1e32bd56c345dea8cde8c4",
+  "liveHash": "85cc4632a55a707909d208449b117640c7bbbf5ea70837e1f423ac36082204b0"
+}

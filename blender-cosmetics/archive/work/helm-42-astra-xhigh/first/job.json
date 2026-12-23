@@ -1,0 +1,17 @@
+{
+  "key": "helm/42",
+  "lane": "astra-xhigh",
+  "name": "Antler Kabuto",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6672,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 281
+  },
+  "conceptHash": "6f80bedaad3fd6adbab9aae1108c5811ace2ba43ce9184a8e92e0ba05ba84188",
+  "liveHash": "02b5e4384a9c6ff69fcd60c6a288d432bfced102a5c0f6b1338e3ce4ff5f8f43",
+  "brief": "Samurai antler kabuto. Two huge branching golden antlers rise off a green central jewel above projecting dark blue brow shelf. Distinct overlapping wide brown-red lamellar neck flaps fan down and outward. Carved mint cheek and squared jaw, thin glowing red eyes. Show open spaces and side profile, no pointed beard."
+}

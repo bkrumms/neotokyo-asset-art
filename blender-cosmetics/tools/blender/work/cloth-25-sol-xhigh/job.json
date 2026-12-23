@@ -1,0 +1,16 @@
+{
+  "key": "cloth/25",
+  "lane": "sol-xhigh",
+  "name": "Ember Shop Polo",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4998,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 270
+  },
+  "conceptHash": "fbd9166e2afcb487c3fec6cc40dde538f9d2f82e5b84fa54b6970157535f7b71",
+  "liveHash": "b82221402fe2bff10120b6a6b12572926973221372aa4eeaa5c855e60a7290d5"
+}

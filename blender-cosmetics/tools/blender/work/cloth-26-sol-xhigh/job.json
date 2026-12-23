@@ -1,0 +1,16 @@
+{
+  "key": "cloth/26",
+  "lane": "sol-xhigh",
+  "name": "Island Lei Shirt",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 9864,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 563
+  },
+  "conceptHash": "f233d2ada8de6103d8899b4898cb06b69d9f7e3b7a3bc3f53a50973520d72656",
+  "liveHash": "0a38455b2515a592e84ff374f246a2cc6e119c03e9d21cca06ddbeec40e32698"
+}

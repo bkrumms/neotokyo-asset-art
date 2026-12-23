@@ -1,0 +1,17 @@
+{
+  "key": "helm/32",
+  "lane": "astra-xhigh",
+  "name": "Crystal Spire Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5316,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 222
+  },
+  "conceptHash": "af115721d0b3b0a68a16700dbf4e15f8635145a238b0f4f48bcce9dba21f68f7",
+  "liveHash": "d85c4c38550346333a58f29b6c60872d6cc36b0859dd8191ac534e28422a0664",
+  "brief": "Tall cobalt and ice blue crystal face mask shaped like an architectural trident. Long rectangular faceted blue vertical spires frame pale cyan recessed flat plates, central blue keel runs full height ending below jaw, violet crystal fins on cheeks, dark teal swept rear sides. Crisp chiseled top and bottom steps, NO dome underneath, no random spikes."
+}

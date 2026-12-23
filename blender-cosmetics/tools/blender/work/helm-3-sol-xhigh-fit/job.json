@@ -1,0 +1,16 @@
+{
+  "key": "helm/3",
+  "lane": "sol-xhigh-fit",
+  "name": "Bronze Slit Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5808,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 242
+  },
+  "conceptHash": "a92c86db36a9cf771eaa8d791b9258f6757bf3b9ca49eb43786a0dbbfa3015de",
+  "liveHash": "9a2c7889859f0be67948fe0399e7b27e9af5d26015e0a5ab8c227a851708ca16"
+}

@@ -1,0 +1,17 @@
+{
+  "key": "helm/12",
+  "lane": "astra-xhigh",
+  "name": "Bitzball Guard Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3849,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 158
+  },
+  "conceptHash": "348fa2adce51ae97162f505c745ef6aa8ff4052ecb3a3612f2717eec4d5a6df2",
+  "liveHash": "74288d7c342cf3d9cbb31cb4ad776cd6656a6d427144265594cdbe086b2ff18d",
+  "brief": "American football helmet in blue and teal with broad vermilion crown stripe. Flat sloping crown and hard angular ear opening. Purple mirrored trapezoidal eye shield. Large green cheek hinge inside violet guard, pale silver-blue tubular face cage, forward projecting open bars with vertical returns. Open underneath and cut away behind."
+}

@@ -1,0 +1,16 @@
+{
+  "key": "cloth/28",
+  "lane": "sol-xhigh",
+  "name": "Pinstripe Suit",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7675,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 405
+  },
+  "conceptHash": "5b57a21cc92d223da1cab92c6292b76c3a4e9ad8da3d48278c107e53c23898d8",
+  "liveHash": "089a8e24e810649abfa85abc6a44c892a84a603cccea029667cd8565e0d82895"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "cloth/6",
+  "lane": "sol-xhigh",
+  "name": "Olive Cargo Vest",
+  "base": "vest",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4671,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 244
+  },
+  "conceptHash": "9e1d3b0730cc86d2e136a6ae81e728eeb3d42b12c21792905905585dc6ef196d",
+  "liveHash": "f2c4244777d2dc7484dd42ce0845004975c658e820140f4c9d1e2b952a2ae167"
+}

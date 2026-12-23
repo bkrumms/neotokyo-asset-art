@@ -1,0 +1,16 @@
+{
+  "key": "cloth/40",
+  "lane": "sol-xhigh",
+  "name": "Scarlet Buckle Jacket",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 8730,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 406
+  },
+  "conceptHash": "b2a8496a92ab107f4c7200b67aa1741df1b66173b8ecdeb1915ac9545cfb0a2a",
+  "liveHash": "659cb17bdabf923ffecf6200127dbf4e8f66799cc4a8daeb97250c26e2cc8194"
+}

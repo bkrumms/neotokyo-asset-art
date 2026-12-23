@@ -1,0 +1,16 @@
+{
+  "key": "cloth/16",
+  "lane": "sol-xhigh",
+  "name": "Pine Field Jacket",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6626,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 335
+  },
+  "conceptHash": "16aac0a1b10a06fe92edc45222a456ccf0d2439b184a51f32441edc5497c8ecd",
+  "liveHash": "dfbb1f5a108c7c45d0b71057df229f0e97b31f22dadc2082cb37acb6bdd8e52b"
+}

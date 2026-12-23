@@ -1,0 +1,17 @@
+{
+  "key": "helm/11",
+  "lane": "astra-xhigh",
+  "name": "Bitzball Cage Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5766,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 244
+  },
+  "conceptHash": "2cc06e43e3562eab609b13f49b94b3b41ec274f0e81567eecc059aa64dbba01f",
+  "liveHash": "056b1b702120e289d10d58dcc6b97ccce7b8e325cb53ca0f233f18a007b1a107",
+  "brief": "American football helmet. Elongated burgundy maroon shell, projecting brow over translucent green visor. Recessed ear, purple roller hub inside gold jaw guard, cool steel tubular face cage stands well clear of face. Match horizontal bars and vertical returns to icon and show negative space, open bottom and lower rear cutout."
+}

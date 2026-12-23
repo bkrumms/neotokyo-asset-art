@@ -1,0 +1,16 @@
+{
+  "key": "helm/28",
+  "lane": "sol-xhigh",
+  "name": "Orchid Cyber Cap",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7299,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 300
+  },
+  "conceptHash": "301f396e97afde6f76fa562df0efb3670eaa3c2da61cc3227b78aac9903fba9c",
+  "liveHash": "44228eb253f64e2fa7058450e93836938d4aed00434ae8ed0f0b01cdef60decd"
+}

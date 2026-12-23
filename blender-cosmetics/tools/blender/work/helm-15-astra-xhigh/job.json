@@ -1,0 +1,17 @@
+{
+  "key": "helm/15",
+  "lane": "astra-xhigh",
+  "name": "Candy Stripe Dome",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 8635,
+    "draws": 3,
+    "materials": 3,
+    "covers": "hair",
+    "kib": 290
+  },
+  "conceptHash": "49d01694b62948044753a6cb1a4f95ee3190252da0c47c054cd3174cf25f4e9e",
+  "liveHash": "57f3588078f09ebd711f4237b76f3dd11e41efa256ce07b23d6bef48d264283d",
+  "brief": "Vivid candy stripe headwear. Bold saturated turquoise, hot bubblegum pink and bright mint green blocks alternate over a large segmented golden orange sculpted fringe with pronounced locks and cream highlights. Purple hanging temple blades, dark teal chin band. Open face as icon. Keep colors intense under studio light."
+}

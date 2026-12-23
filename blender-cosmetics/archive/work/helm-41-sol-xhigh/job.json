@@ -1,0 +1,16 @@
+{
+  "key": "helm/41",
+  "lane": "sol-xhigh",
+  "name": "Brass Automaton",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5994,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 228
+  },
+  "conceptHash": "1c189e3be9dfc9ef4c23c0842923ef7cbd1b707d57f294fb3904bfc4488cd0af",
+  "liveHash": "15a57573b14ce0add47c94854c2aa1468d96c77208de754fdfef155bbbfc6e51"
+}

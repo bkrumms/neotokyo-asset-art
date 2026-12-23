@@ -1,0 +1,16 @@
+{
+  "key": "helm/23",
+  "lane": "sol-xhigh",
+  "name": "Silver Hoplite Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5224,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 217
+  },
+  "conceptHash": "53b9a172ea9e3deaf8a0e64c7787fa276fb591c555a5c66db443ea9c4125c45b",
+  "liveHash": "2b986b40440bcd131a76b05cc5e545c44f090ced9b6e6d77917d639559079889"
+}

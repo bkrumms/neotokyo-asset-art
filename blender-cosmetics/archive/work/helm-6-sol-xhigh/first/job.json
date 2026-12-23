@@ -1,0 +1,16 @@
+{
+  "key": "helm/6",
+  "lane": "sol-xhigh",
+  "name": "Flight Goggles",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6545,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 264
+  },
+  "conceptHash": "d68c8edc52da56fc9b518a761564aa42ec1eb3a665b8cf17aa4fdc3ee5fe5155",
+  "liveHash": "69d29f2cb994862d517630178d927db452c6f64a76fb7d9889e1d999bed2a079"
+}

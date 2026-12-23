@@ -1,0 +1,17 @@
+{
+  "key": "helm/7",
+  "lane": "astra-xhigh",
+  "name": "Sage Scanner Visor",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5113,
+    "draws": 6,
+    "materials": 6,
+    "covers": "hair",
+    "kib": 209
+  },
+  "conceptHash": "3a222533e849f5618a6ed6e251fccf4dea8fe50ea6a717ff9b594e74438a78f5",
+  "liveHash": "5be167ca5daa5fb3f9c2b468ebf835d97d39366004d79e5d307aed0eda779d2a",
+  "brief": "Open sci-fi scanner over sage green swept spiky hair. Heavy graphite headband over hair, square ear block and tiny red green detector lights. Thin translucent pale lavender rectangular HUD scan pane extends from temple across eyes. Show how scanner hinges and short angular opposite rim attach. Hair swept like the icon, open face, no helmet."
+}

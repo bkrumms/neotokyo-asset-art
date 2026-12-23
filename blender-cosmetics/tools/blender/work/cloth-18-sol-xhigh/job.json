@@ -1,0 +1,16 @@
+{
+  "key": "cloth/18",
+  "lane": "sol-xhigh",
+  "name": "Violet Glitch Hoodie",
+  "base": "vest",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6694,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 335
+  },
+  "conceptHash": "f5069034e0b1f2326d732db108a099686bd6a0d6ffc5f868fd486c370562b270",
+  "liveHash": "e4086c796b01e99aeb0c018497c8f76f8536161e953348d0e7897ace70aef3a6"
+}

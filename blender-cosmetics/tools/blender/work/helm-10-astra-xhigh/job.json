@@ -1,0 +1,17 @@
+{
+  "key": "helm/10",
+  "lane": "astra-xhigh",
+  "name": "Deep Scan Optics",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7496,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 313
+  },
+  "conceptHash": "75a1484ac60a65d800d270e1b957d3863518d15ecef8f0313b57e9ccaec3ad3a",
+  "liveHash": "da551cb9ba108fc456cf4da3a616abde8976e7816b14ec6fbb8ca60819cfdd3b",
+  "brief": "Deep Scan Optics. The face is on the RIGHT of the attached icon. A compact angular deep-petrol teal mechanized diver face with TWO tall vertical turquoise green glowing windows separated by a projecting wide armored center bridge. Preserve the boxy stepped forehead, small raised mint top insert, angular indigo temple braces, long hanging squared cheek plates and an inverted U cutout at the bottom of the face. A separate chunky blue-violet lower jaw with a dark slotted chin is visible underneath. Each side has an enormous circular periwinkle steel disk inside nested dark indigo thick rings with a raised angular zigzag inset. A thick beveled silver blade aerial sweeps UP and BACK from the ear at 45 degrees. Match the illustrated proportions and the individual panel edges. NO horizontal eye slit, NO black ball, NO wire antenna, NO human facial features."
+}

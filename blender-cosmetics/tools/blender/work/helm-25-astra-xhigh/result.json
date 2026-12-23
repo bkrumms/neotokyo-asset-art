@@ -1,0 +1,41 @@
+{
+  "technical": {
+    "triangles": 4756,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 217
+  },
+  "signature": {
+    "inputs": {
+      "job.json": "c7679c9cc38e3620a0af13cfe0dfbea255124c4d6ca3050d26399c64fbc092c8",
+      "source.png": "2b7a0d88112ac67259678467689661d8a81e5020d93d7fbbba5339764f00d1c5",
+      "sheet.jpg": "45adca8c384f78609066f35aa2e5d05b7a3a2eb688d0328b84a225756eaac730",
+      "design.py": "1c714b7d802e76da82d21f1c354ce04ee5f10f4cbbab9be9784312aa233bfc40",
+      "candidate.blend": "aad49306782eb7d016860e2b2eb052d6518f35e4fa95ed5a12f835c9fdedc425",
+      "candidate.glb": "867c26bea4cde0c4dde8126813ae3f9e88e1a5b1337f6370c6633e56d2f21612",
+      "front.png": "459fa2912840151c1a8d14836b7f99055aa5e27e0a783ea7afab7049961e0fe8",
+      "profile.png": "b5d5e47d7ae5ee9a7a6c41be5fd93cc0bb6d46e4d3fb2dae7ad01e267b36b69a",
+      "rear.png": "93aeeec9192a1822967dd51fce72f3740fd78f2db94bec1ac65c66ca6f714224",
+      "hero.png": "6f30cba67e5a78b68e102e37f3abdd413a91fe807f8d873d05de1f7ae77b2349",
+      "before.png": "3619e8fca4fa88bdb3bc3c2348b198a938efeef4ec2e429e65b13a13e4940601",
+      "worn.png": "f0bb15f2598cba65e56fa29b4cc5d2a94d225c02b466c9dc96f14920ae1fa1d2",
+      "back.png": "4484c8302dee6574440797ca737967a32bc86eb0ac4ae7900d6f5e4a32834a1f",
+      "town-before.png": "96ef83dd20d33fe9cebb4010eb015eee221e973e1cf4fb3e4c4649060ad1f1fa",
+      "town.png": "da2d96dec2db3e968ace008588330b692936107ac93c80e4de3ef261f5384ce3",
+      "action.png": "5f26dff76f482959bfe630519e0331ad175ded25ecf3b5c9aea85a389620de69",
+      "action2.png": "721d02a25a8f63e37e2122f7e229b64aa71a52d9932447bf09c7499c0838d346",
+      "action3.png": "5e497f8775e3b5a16f87f24cb7a7afdd2a178ec7d7ddf11e33647a29d0deb7a7",
+      "review.html": "0be727bdc621946296853bf7badab852a4f0df542147d2f2e3e569265977691d"
+    },
+    "helpers": {
+      "flow/bench.py": "c7a15856f189fe81d781ca4138c6ae544a7af9f0c855bbde190d5107a624ce95",
+      "kitx.py": "984b91d899cff8f49c108ead01b76c168d74822d484e46eb0ebc017d97b462e9",
+      "build_rook.py": "c7d6d26a51419cefb7da3685332b298f1db76b3e48771b43c209f5cb9e95f7e9",
+      "weapons.py": "66b489c845c211743ee4c0e4818e6b341652e088b9f9bac8b23cd471f2e49286",
+      "concepts/cloth-52/build.py": "4e953d36df3a306803bba895ba9fd75f1eb45629cc87b7c176b4f11e5e6e772e"
+    }
+  },
+  "review": true,
+  "cuts": 3
+}

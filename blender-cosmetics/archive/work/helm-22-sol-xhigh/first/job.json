@@ -1,0 +1,16 @@
+{
+  "key": "helm/22",
+  "lane": "sol-xhigh",
+  "name": "Glacier Shield Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5892,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 248
+  },
+  "conceptHash": "c27e6935c00ef97cfa84016bc057cf48fe778004a6cdff5f7e66c166de841b49",
+  "liveHash": "a97abf35b39b7b1c7f56dfb23afdd09ca093dc69b82a03bbb2d346a4ecd741d0"
+}

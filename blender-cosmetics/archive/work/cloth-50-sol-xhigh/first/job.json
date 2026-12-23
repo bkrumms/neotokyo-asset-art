@@ -1,0 +1,16 @@
+{
+  "key": "cloth/50",
+  "lane": "sol-xhigh",
+  "name": "Obsidian Life Suit",
+  "base": "aegis",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 12251,
+    "draws": 5,
+    "materials": 5,
+    "covers": "torso",
+    "kib": 610
+  },
+  "conceptHash": "bb6b335d1df6e5d3026cce40ff3dfd0a02870bff088b313765a806d19eb6f00c",
+  "liveHash": "bcd29c956ee07c3813b127503e5fa4b850121d78ead8701a049e7ab16cb7bede"
+}

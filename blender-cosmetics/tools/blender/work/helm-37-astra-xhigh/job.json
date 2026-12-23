@@ -1,0 +1,17 @@
+{
+  "key": "helm/37",
+  "lane": "astra-xhigh",
+  "name": "Orbit Pilot Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6818,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 258
+  },
+  "conceptHash": "e4ebe3841c961ff9144f35b65bb80594d20c34c9b1ec9fd8bfe55758aaa2dc6b",
+  "liveHash": "87276e2eef61799af2d8996deac4b3c39bdd2d95049a735d9cb1cb0f4c28a844",
+  "brief": "Orbit Pilot robot helmet faces RIGHT in the supplied icon. The two tall parallel vertical pale lilac WHITE luminous slots on the purple front ARE THE EYES. Each bar has tiny rows of four square light pixels above and below it. Directly under them is a SINGLE projecting silver framed angular oval intake with a deep blue-black recessed opening. Arch the continuous dark purple armored face up and over the head with shaded violet ridges. The LEFT of the icon is a bulky side earpiece, a dark petrol blue angular layered pod with a single recessed muted red pivot inside a thick pale silver segmented C-shaped support sweeping around the side of the head. Match the three-quarter view precisely. FRONT view MUST show the two tall white glowing rectangular eye slots and one silver breathing port below, absolutely no separate mask, no black eyes, no visor, no generic human nose or grille. Compact, tall and tapered at the jaw."
+}

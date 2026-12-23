@@ -1,0 +1,18 @@
+{
+  "key": "weapon/6",
+  "lane": "arsenal",
+  "name": "Pistol",
+  "base": "pistol",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 228,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 27
+  },
+  "conceptHash": "ec86340623702af21461aaa3d7bf375ebe0be72f0ad888040aa2ad260ee1451a",
+  "liveHash": "5082f8da70729841822a54f083d606b290fcdf74017eb537a791a807572f51fc",
+  "length": 0.69,
+  "brief": "Target 0.69 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

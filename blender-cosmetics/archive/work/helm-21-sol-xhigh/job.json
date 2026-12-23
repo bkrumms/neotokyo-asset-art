@@ -1,0 +1,16 @@
+{
+  "key": "helm/21",
+  "lane": "sol-xhigh",
+  "name": "No. 69 Racing Visor",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7859,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 322
+  },
+  "conceptHash": "591f799c4a93f80102c3a71a9d643061324a7ff7908b12db53f3731a68dc7980",
+  "liveHash": "521cc68930b819d9caecf6b95507fd82637403f7e5261a6f750d4f1ca2f5c3ba"
+}

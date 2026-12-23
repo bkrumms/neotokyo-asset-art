@@ -1,0 +1,16 @@
+{
+  "key": "helm/55",
+  "lane": "sol-xhigh",
+  "name": "Solar Hunter Visor",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5936,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 250
+  },
+  "conceptHash": "ce8b00205a09e50486ccb69e296112f366b8bb6ac1a92228127fecfded02d7ba",
+  "liveHash": "239de9c7a5a6fa89effcdd2249097c50bac54feee1c4f71c2768d3bd3b052d05"
+}

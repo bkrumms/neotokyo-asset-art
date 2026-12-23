@@ -1,0 +1,16 @@
+{
+  "key": "cloth/35",
+  "lane": "sol-xhigh",
+  "name": "Ember Eye Cuirass",
+  "base": "aegis",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 13311,
+    "draws": 6,
+    "materials": 6,
+    "covers": "torso",
+    "kib": 674
+  },
+  "conceptHash": "cce61a9b6a540699021c5628790b5afcf0d9e04619ad321426c1f11e49f4e569",
+  "liveHash": "6fa7cec5ed1db2e76424f86dfed1343d9586ea5e3439677a66ce30a2a33bdfd0"
+}

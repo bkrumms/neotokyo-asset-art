@@ -1,0 +1,17 @@
+{
+  "key": "helm/26",
+  "lane": "astra-xhigh",
+  "name": "Triple Lens Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6612,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 276
+  },
+  "conceptHash": "30d6ee10b7697886e38b5e9a4eaa93a98bf49f06ba32c1c5578f4b43b43eefa5",
+  "liveHash": "4c5a5933f4f13f70384ccadaa4cbc0ec5c62bb5f888305618a4a3ea0e368fc63",
+  "brief": "Three distinct narrow pale lavender glass sensor windows stagger down the front in deep stepped graphite frames. Dark petrol green faceted shell, two short dark cylinders rising behind, blue square earpieces, separated green angular cheek pods framing charcoal muzzle. Match forward depth of each ledge."
+}

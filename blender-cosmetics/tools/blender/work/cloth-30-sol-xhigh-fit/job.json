@@ -1,0 +1,16 @@
+{
+  "key": "cloth/30",
+  "lane": "sol-xhigh-fit",
+  "name": "Sapphire Exosuit",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7767,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 391
+  },
+  "conceptHash": "18a69dd8c6f42e2699631f67d33db0c6e0714b8ad35033d0ed9f82db822ccaa2",
+  "liveHash": "5b6de5e88059c179aaad0007a51661175f02e35467d1e4503905b6b5fb2104bf"
+}

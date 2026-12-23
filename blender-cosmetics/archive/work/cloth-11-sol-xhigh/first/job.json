@@ -1,0 +1,16 @@
+{
+  "key": "cloth/11",
+  "lane": "sol-xhigh",
+  "name": "Shredded Rose Tee",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4579,
+    "draws": 1,
+    "materials": 1,
+    "covers": "torso",
+    "kib": 239
+  },
+  "conceptHash": "053a332f97ce25e24240805815ee83a35a8e246a9277c3ad66189b268f453284",
+  "liveHash": "cb266ec3c6e19241458917c76e372c4d442645a31c607d0ce6c532c51f5296d7"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "cloth/36",
+  "lane": "sol-xhigh-fit",
+  "name": "Tide Shinobi Armor",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 13657,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 709
+  },
+  "conceptHash": "70db71e1a8585c92af43fd77e98d6d6401c2f5aff890964268e8575aaed56d81",
+  "liveHash": "0febb9952c80ff74141548754c8f8f318a52f8be394827e38ab8752096d3f314"
+}

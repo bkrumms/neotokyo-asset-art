@@ -1,0 +1,16 @@
+{
+  "key": "cloth/9",
+  "lane": "sol-xhigh",
+  "name": "Cobalt Riot Suit",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 10941,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 554
+  },
+  "conceptHash": "3c3b37f494eba5cf3638b73e51c2852d810df1285a3c2f4fb9de2bafc603ef69",
+  "liveHash": "c31b63e36f9c7f5e3639fdf01ddd9f375ba028ee3d46a0ec9071193b8baae2ea"
+}

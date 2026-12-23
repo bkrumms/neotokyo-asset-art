@@ -1,0 +1,17 @@
+{
+  "key": "helm/22",
+  "lane": "astra-xhigh",
+  "name": "Glacier Shield Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5892,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 248
+  },
+  "conceptHash": "76fcf4699fcf02f19ef7d5bfa16978d86a082a0e13512daaa5699367b507894d",
+  "liveHash": "a97abf35b39b7b1c7f56dfb23afdd09ca093dc69b82a03bbb2d346a4ecd741d0",
+  "brief": "Dominant huge translucent ice-cyan prismatic shield is the face, bright bevel and frosted diagonal glints. Five-sided tapered front extends far forward to small stacked metal chin vent. Dark plum indigo stepped rear shell with pointed ears projecting outward, thin ridge on top, turquoise pivot under shield edge. Show shield thickness, returns and mounting from all angles."
+}

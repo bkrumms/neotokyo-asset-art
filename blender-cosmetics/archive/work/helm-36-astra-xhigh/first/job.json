@@ -1,0 +1,17 @@
+{
+  "key": "helm/36",
+  "lane": "astra-xhigh",
+  "name": "Bionic Jaw",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7238,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 282
+  },
+  "conceptHash": "2785056710c8757b9e6b71fc4c434e5a6faac147e6b87b074d5215c6741e82e2",
+  "liveHash": "3e863c908bc4a0ada053dbcdf800663094b25b93aa4a5a4b8999f356641c50eb",
+  "brief": "Asymmetric bionic jaw half mask on an open black band. Leave upper skin area OPEN for wearer, single green optical scope on one side, purple ear modules and visible dark cables. Ribbed black jaw with steel violet projecting blue vent muzzle. No painted face, no full helmet."
+}

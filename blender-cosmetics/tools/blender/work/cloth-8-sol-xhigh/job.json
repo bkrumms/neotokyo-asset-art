@@ -1,0 +1,16 @@
+{
+  "key": "cloth/8",
+  "lane": "sol-xhigh",
+  "name": "Crossbelt Duster",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7776,
+    "draws": 5,
+    "materials": 5,
+    "covers": "torso",
+    "kib": 390
+  },
+  "conceptHash": "aad63252609c74c69aad1bcef8de0739637c9a025f281bc00726a622d300a4fb",
+  "liveHash": "ccd70e8e7ae2f4dc30e310d33517327e2fcb02c605cde3dbd08ba736d40c946d"
+}

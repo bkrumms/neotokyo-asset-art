@@ -1,0 +1,16 @@
+{
+  "key": "cloth/15",
+  "lane": "sol-xhigh",
+  "name": "Fixer Longcoat",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 9744,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 481
+  },
+  "conceptHash": "1ca11697ccbc09200fa930050f1711058515eb4ff3096912dff331d3559f853f",
+  "liveHash": "85b9302e6bdb9de531789df6c9b0d76c8b9237432a8a97a5f6f4923ac3b5af51"
+}

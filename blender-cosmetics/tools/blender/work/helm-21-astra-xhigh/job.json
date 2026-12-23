@@ -1,0 +1,17 @@
+{
+  "key": "helm/21",
+  "lane": "astra-xhigh",
+  "name": "No. 69 Racing Visor",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7859,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 322
+  },
+  "conceptHash": "ce7379c0481beb8986dc289d052516de29ab9018c9061d66801ff6df0aab9257",
+  "liveHash": "521cc68930b819d9caecf6b95507fd82637403f7e5261a6f750d4f1ca2f5c3ba",
+  "brief": "Orange racing visor with big readable 69 on side. Backwards slanted low tangerine wedge cap with broad projecting angular rear bill. Dark blue temple and headset. Cyan curved blade visor with dangling forward tip, dark teal boom to lavender mic. Keep deep open face and slashes of yellow trim."
+}

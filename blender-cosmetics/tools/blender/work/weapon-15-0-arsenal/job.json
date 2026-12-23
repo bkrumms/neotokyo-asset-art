@@ -1,0 +1,18 @@
+{
+  "key": "weapon/15-0",
+  "lane": "arsenal",
+  "name": "Charge Blade",
+  "base": "cleaver",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5686,
+    "draws": 7,
+    "materials": 4,
+    "covers": null,
+    "kib": 232
+  },
+  "conceptHash": "ca57502be8a27f544cff6c151415249c6e85c459e069008f44509b60ff9a2e8d",
+  "liveHash": "2df7ad44d55fe2abdbf2789a281bc47b65d009bcdfb47d27933a1ec77f5bb33d",
+  "length": 2.06,
+  "brief": "Target 2.06 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

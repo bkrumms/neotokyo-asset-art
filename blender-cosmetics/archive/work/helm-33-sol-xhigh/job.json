@@ -1,0 +1,16 @@
+{
+  "key": "helm/33",
+  "lane": "sol-xhigh",
+  "name": "Mantis Flight Helm",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5924,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 250
+  },
+  "conceptHash": "8fc082adf54c4d756cc2b345bac53e01e81635dcbbf02c856d242e82be9d1482",
+  "liveHash": "5f0a838a9caa59ae17aa963168a487de3dc9c7d0d9fd57154b86a02e0f4a2852"
+}

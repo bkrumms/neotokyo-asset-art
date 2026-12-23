@@ -1,0 +1,16 @@
+{
+  "key": "cloth/7",
+  "lane": "sol-xhigh",
+  "name": "Bubblegum Puffer",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 8422,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 388
+  },
+  "conceptHash": "8b1510ec61b8ded57591fd8bc8268908c307df36f2f7d4233480f541c00098b6",
+  "liveHash": "9385f7f95f1f4681fb7c6ce59d2a6f90291776ed8916b7075c54110135b09b4c"
+}

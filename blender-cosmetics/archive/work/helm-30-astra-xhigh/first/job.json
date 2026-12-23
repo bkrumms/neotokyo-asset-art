@@ -1,0 +1,17 @@
+{
+  "key": "helm/30",
+  "lane": "astra-xhigh",
+  "name": "Jade Mane Half-Mask",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3121,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 117
+  },
+  "conceptHash": "1747f58cad64361f85cea317f9531acfc5cec7e8392b8563d314601c2ddfcccb",
+  "liveHash": "78fe6bf5526e988d1ab672c6de851791de227728affeea20ba7d214ff427b0bc",
+  "brief": "Separate open forehead jade green windswept crest of long tapered locks on a thin teal brow rail with small dangling jade plate, and red lacquer sculpted lower-face half mask with swept corners, sharp projecting red nose, dark angular mouth and bronze lip. Open eye space. No full head shell."
+}

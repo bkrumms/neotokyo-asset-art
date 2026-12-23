@@ -1,0 +1,16 @@
+{
+  "key": "helm/11",
+  "lane": "sol-xhigh",
+  "name": "Bitzball Cage Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5766,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 244
+  },
+  "conceptHash": "65eb70291495b3c514a0551fa0c5eea5c1bab0990beb579a5d32b20b9812331e",
+  "liveHash": "056b1b702120e289d10d58dcc6b97ccce7b8e325cb53ca0f233f18a007b1a107"
+}

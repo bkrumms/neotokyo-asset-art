@@ -1,0 +1,18 @@
+{
+  "key": "weapon/7",
+  "lane": "arsenal",
+  "name": "Rifle",
+  "base": "rifle",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 388,
+    "draws": 2,
+    "materials": 2,
+    "covers": null,
+    "kib": 43
+  },
+  "conceptHash": "e437a5bac049406fa2aca20ef9356039af0c3e74ba097b71f38bcc83b9784695",
+  "liveHash": "09f0322417204a3bc3a8de41468adb8cd5154565eac5490fe99a8a86009d2349",
+  "length": 1.35,
+  "brief": "Target 1.35 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

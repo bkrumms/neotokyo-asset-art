@@ -1,0 +1,16 @@
+{
+  "key": "helm/46",
+  "lane": "sol-xhigh",
+  "name": "Ape Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7732,
+    "draws": 2,
+    "materials": 2,
+    "covers": "head",
+    "kib": 188
+  },
+  "conceptHash": "e5c1909ea27ac94d27462667e5a7a83b9e4f654dc1c77b6e664450b90cf70f11",
+  "liveHash": "ad75685ad25c1786e8a5fd2286a85a205adf3f9cd78e4551df7e0709bf8de558"
+}

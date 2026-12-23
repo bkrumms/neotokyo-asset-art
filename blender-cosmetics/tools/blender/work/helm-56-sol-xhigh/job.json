@@ -1,0 +1,16 @@
+{
+  "key": "helm/56",
+  "lane": "sol-xhigh",
+  "name": "Red Cap & Moustache",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4063,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 146
+  },
+  "conceptHash": "03bfb3734330508fddb267652665e3aa9249f0055bb58752820a32a38c8b96b0",
+  "liveHash": "7a4674eea840ff186a2d24c0924fa0bcbfbaa04bc1d91d1cc565f02bf5c97813"
+}

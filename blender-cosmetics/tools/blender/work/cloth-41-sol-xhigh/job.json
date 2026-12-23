@@ -1,0 +1,16 @@
+{
+  "key": "cloth/41",
+  "lane": "sol-xhigh",
+  "name": "Gilded Wing Mail",
+  "base": "aegis",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 13907,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 693
+  },
+  "conceptHash": "df23a34156f4935d082bc33e14dcf82fac25cd47d9794242df796084fbfc6df3",
+  "liveHash": "1b0f4c7524c220c4fed8e2ac143b2f708088873acb8267ed717e74b46f713b0c"
+}

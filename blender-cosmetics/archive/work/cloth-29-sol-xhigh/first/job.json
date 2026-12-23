@@ -1,0 +1,16 @@
+{
+  "key": "cloth/29",
+  "lane": "sol-xhigh",
+  "name": "Forest War Mantle",
+  "base": "aegis",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 12397,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 603
+  },
+  "conceptHash": "fedf54a618189cf5f1ffedcee900750477c4a8279725ffe79bccdeecad46a3dd",
+  "liveHash": "72c9e93ff76dee36bb65931cbd66e0f2261173386e4d616522230173ed18d6cb"
+}

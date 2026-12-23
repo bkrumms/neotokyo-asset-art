@@ -1,0 +1,16 @@
+{
+  "key": "cloth/42",
+  "lane": "sol-xhigh",
+  "name": "Saffron-Trim Robe",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7842,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 416
+  },
+  "conceptHash": "75d180a2b729045c980553a8acb3b286a8414492b1e6e10fe9849ea9bc86038b",
+  "liveHash": "7662636b6ec757c61bfd90b19376d1c03418bd8f902d14416f77f8cc55a10d6e"
+}

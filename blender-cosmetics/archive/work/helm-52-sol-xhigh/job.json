@@ -1,0 +1,16 @@
+{
+  "key": "helm/52",
+  "lane": "sol-xhigh",
+  "name": "Amber Patrol Visor",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5980,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 252
+  },
+  "conceptHash": "d532ca3a8c9a1cb16ea7904ab40cc2d671f57de6b9e93cb72348e66b14372d57",
+  "liveHash": "e4169783276d5d4b697b9cb6205c536692a9cb8bb108b637e67d0ac5f9c3d02f"
+}

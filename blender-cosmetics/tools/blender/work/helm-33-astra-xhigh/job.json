@@ -1,0 +1,17 @@
+{
+  "key": "helm/33",
+  "lane": "astra-xhigh",
+  "name": "Mantis Flight Helm",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5924,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 250
+  },
+  "conceptHash": "3ae9a522fb6c65480e444c045eaa3c4743d61d31b26b4e81a3ee7dcb01ab3808",
+  "liveHash": "5f0a838a9caa59ae17aa963168a487de3dc9c7d0d9fd57154b86a02e0f4a2852",
+  "brief": "Angular mechanical mantis. Faceted cyan green thorax brow and long violet eye shield narrowed into stepped chin grille. Two long bright green blade antennae swept up behind, sharp swept dark blue layered side wings and green rails extending down and forward past jaw. Preserve insect profile gaps and planar cheeks."
+}

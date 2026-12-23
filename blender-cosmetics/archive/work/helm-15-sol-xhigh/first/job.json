@@ -1,0 +1,16 @@
+{
+  "key": "helm/15",
+  "lane": "sol-xhigh",
+  "name": "Candy Stripe Dome",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 8635,
+    "draws": 3,
+    "materials": 3,
+    "covers": "hair",
+    "kib": 290
+  },
+  "conceptHash": "05ed881429517004bf42baad30e0f60e467f5d9295a05f5466abe6f2c2602819",
+  "liveHash": "57f3588078f09ebd711f4237b76f3dd11e41efa256ce07b23d6bef48d264283d"
+}

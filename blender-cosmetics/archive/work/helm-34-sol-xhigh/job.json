@@ -1,0 +1,16 @@
+{
+  "key": "helm/34",
+  "lane": "sol-xhigh",
+  "name": "Dragon Fin Helm",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5968,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 253
+  },
+  "conceptHash": "89b00e6526749a1855344778d51149353d10160782e9eaf605e52284791ba5be",
+  "liveHash": "f09b19181c4692be595104ab58447368de9c3537e55ad6ad6c935e4ac6f6ba3e"
+}

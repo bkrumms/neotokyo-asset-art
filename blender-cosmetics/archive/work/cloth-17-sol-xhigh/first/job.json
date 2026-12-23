@@ -1,0 +1,16 @@
+{
+  "key": "cloth/17",
+  "lane": "sol-xhigh",
+  "name": "Midnight Zip Hoodie",
+  "base": "vest",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6638,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 328
+  },
+  "conceptHash": "d0e60d95fbace0ea88f6a010a24ba60b44abad74746f024e1b43db5c50d7931e",
+  "liveHash": "22924f2f7102dda5691b20274128ef7dc5d6dfdffd6bd185e74e15b6cdfcbda5"
+}

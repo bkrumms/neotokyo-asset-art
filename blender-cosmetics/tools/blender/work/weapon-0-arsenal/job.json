@@ -1,0 +1,18 @@
+{
+  "key": "weapon/0",
+  "lane": "arsenal",
+  "name": "Pocket Knife",
+  "base": "knife",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 250,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 29
+  },
+  "conceptHash": "4d1edcf67569ea5bb38279c5aee45c3291c237f8556d6bd2f91f5267971ec069",
+  "liveHash": "3bbe65c454bdfcafaeccee05b0856723f1109bebe1e2282a734b2f0fd7829b0c",
+  "length": 0.73,
+  "brief": "Target 0.73 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

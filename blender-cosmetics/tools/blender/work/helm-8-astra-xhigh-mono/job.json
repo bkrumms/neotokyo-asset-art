@@ -1,0 +1,17 @@
+{
+  "key": "helm/8",
+  "lane": "astra-xhigh-mono",
+  "name": "Violet Mic Shades",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5001,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 208
+  },
+  "conceptHash": "1dd014b3de287393346e6a38de0aa5123b5bb42140e6c54c09ef9a9d7af12ff9",
+  "liveHash": "87525b5477192fa7b3286531a89653a14813849a2c805c98b3137d32af6756f3",
+  "brief": "ASYMMETRICAL single-eye tactical communicator. A tiny lavender transparent rectangular eyepiece hangs in front of the RIGHT EYE ONLY (viewer left in the FRONT view). In front view show a small narrow pane on the left quarter of the frame coming from the microphone earpiece. STOP BEFORE the nose. The entire opposite eye area and bridge are EMPTY AIR. One blue-green ear radio with a short hinge to the small monocular display above a bent indigo boom ending in a box mic. NO sunglasses, NO full-width visor, NO bridge and NO second lens. Match the auburn spiky windswept hair and dark teal hinge from the icon. Empty space under hair, no face. Front view is essential."
+}

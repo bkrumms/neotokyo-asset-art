@@ -1,0 +1,17 @@
+{
+  "key": "helm/29",
+  "lane": "astra-xhigh",
+  "name": "Red Recon Scope",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6888,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 291
+  },
+  "conceptHash": "def798ef43e59792ad76be81b030db4a371fb8d3b8991a675c4695c5791aea31",
+  "liveHash": "b18794070db4545ae05b121820f77d4f8c2b090d8fb635645edaf94efb8c78a2",
+  "brief": "Red recon scope. Stepped red brow with a single glass GREEN optical barrel and round red bezel above a short faceted blue chin respirator and ribbed grille. Round red ear pivots. Two long flat dark steel rails swept diagonally up and far behind the head. Preserve separated rail ends in every view."
+}

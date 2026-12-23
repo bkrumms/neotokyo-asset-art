@@ -1,0 +1,17 @@
+{
+  "key": "helm/45",
+  "lane": "astra-xhigh",
+  "name": "Starcrest Mech Helm",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6092,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 259
+  },
+  "conceptHash": "eb26ee4b900d1a890a296ecabfc988be44e5a6dc9eaf0d23832698237086a961",
+  "liveHash": "7cbc2979c1d56932fc91e2372bcc87ecc6bdda42dd1625de2140760c6184559c",
+  "brief": "Starcrest mechanical kabuto with angular pale lavender steel cheeks, deep purple slashed vents, gold narrow eyes under dark stepped brow and tall magenta central forehead gem. FOUR long gold antenna blades in a wide fan with two nearly vertical and two far out to sides. Keep crisp white stepped snout and magenta chin."
+}

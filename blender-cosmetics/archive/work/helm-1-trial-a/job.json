@@ -1,0 +1,14 @@
+{
+  "key": "helm/1",
+  "lane": "trial-a",
+  "name": "Rose Motocross Helm",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5980,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 251
+  }
+}

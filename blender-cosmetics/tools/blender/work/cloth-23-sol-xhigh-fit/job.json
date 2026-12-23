@@ -1,0 +1,16 @@
+{
+  "key": "cloth/23",
+  "lane": "sol-xhigh-fit",
+  "name": "Gunmetal Carapace",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 12293,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 611
+  },
+  "conceptHash": "ec4586ca711dd2cf17af99cb83a2c894f375791ad1ba143a0275e020e80e98e1",
+  "liveHash": "ead3e630e555fa9295b218f3294bb415f06de617245337a70542469cb6fbd5bf"
+}

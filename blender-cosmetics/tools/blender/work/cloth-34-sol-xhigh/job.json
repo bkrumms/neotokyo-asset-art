@@ -1,0 +1,16 @@
+{
+  "key": "cloth/34",
+  "lane": "sol-xhigh",
+  "name": "Silver Titan Plate",
+  "base": "aegis",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 15037,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 747
+  },
+  "conceptHash": "4731eaf6baddaa472c79be447e7dc8c1d79dd1559bf97d836bc00b0b02a29515",
+  "liveHash": "c28de3507192046bc427fa6f9e59c3c32b247c4922822a8f35ef8a7d079d0a9a"
+}

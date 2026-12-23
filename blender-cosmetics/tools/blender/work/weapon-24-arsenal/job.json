@@ -1,0 +1,18 @@
+{
+  "key": "weapon/24",
+  "lane": "arsenal",
+  "name": "Hand Blaster",
+  "base": "arc",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1408,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 138
+  },
+  "conceptHash": "982e2024da6a7dfb815b713e2399eb6c3cec829ae30934c5d639de63aa2bd7e2",
+  "liveHash": "c6e499ecb34b5cf9397d8d001505dce2bc1854765588102261c6bd3c8bf0e47d",
+  "length": 1.2,
+  "brief": "Target 1.2 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

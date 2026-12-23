@@ -1,0 +1,17 @@
+{
+  "key": "helm/35",
+  "lane": "astra-xhigh",
+  "name": "Rustbone Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3070,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 94
+  },
+  "conceptHash": "463c44ea0a9c49b361ed250af562da6793d994df777ef0a2bf9ee3bec62b66c9",
+  "liveHash": "18082693b7918181599cf734bf4882c034d618dde70ae216db3f1f2dd605e62c",
+  "brief": "Rectangular brown and sand carved bone death mask. Brow sharply lowered over narrow red lens slits. Square ears, high flat forehead, deep triangular black nasal cavity and straight recessed shut mouth, outlined pale blocky mandible. Protruding cheekbones. Angular planar contour with flat chin, no ball shell."
+}

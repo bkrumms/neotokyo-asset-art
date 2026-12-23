@@ -1,0 +1,16 @@
+{
+  "key": "helm/4",
+  "lane": "sol-xhigh",
+  "name": "Sea Glass Faceplate",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5728,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 238
+  },
+  "conceptHash": "b8fd8a944f7e15d3d2d18e0bdbb580baa521ca5a84e37e0cbb4bcc10e141cbf6",
+  "liveHash": "36d44d3ddeb70166f1be1ea02ba4f9bf4ca1c36aa80d4926e9fe41429afee5a4"
+}

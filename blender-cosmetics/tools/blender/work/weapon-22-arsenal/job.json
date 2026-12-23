@@ -1,0 +1,18 @@
+{
+  "key": "weapon/22",
+  "lane": "arsenal",
+  "name": "Gravity Gun",
+  "base": "arc",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 276,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 35
+  },
+  "conceptHash": "bb776822ccb0c3d3917552f1bbf32561c16fc066aaf6d53643c2459ca2bbc932",
+  "liveHash": "835ff60a12b799afe9f57d7644d6247d6e6e13aaceda84a1dd9b3ffa93ad8346",
+  "length": 1.28,
+  "brief": "Target 1.28 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

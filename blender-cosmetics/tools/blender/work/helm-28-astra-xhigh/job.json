@@ -1,0 +1,17 @@
+{
+  "key": "helm/28",
+  "lane": "astra-xhigh",
+  "name": "Orchid Cyber Cap",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7299,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 300
+  },
+  "conceptHash": "db488540c1d2ba0d95c6e88f0751f7bc850aa9de687b83f0e6c8bcec2e83e595",
+  "liveHash": "44228eb253f64e2fa7058450e93836938d4aed00434ae8ed0f0b01cdef60decd",
+  "brief": "The icon is a BACKWARDS sports cap with an integrated fuchsia goggle under the adjustable strap. The ONLY bill is a long flat extension on the BACK above the nape, opposite the lens. In the side view the pink glass is on the far RIGHT and the one projecting bill is on the far LEFT. It is a single-billed cap rotated 180 degrees. The entire FRONT has a vertical forehead with a narrow adjustable strap and semicircle cutout flush directly against the pink goggles. Nothing hangs or projects above the eyes. Continuous violet shell panels with a sweeping green stripe, a long single rear bill, neon pink angular glass, stacked mint green and fuchsia box ear modules. Keep the pink goggles and ear modules attached in ALL views. Front view shows only pink goggles, strap and ear units. Rear shows a smooth crown over a single wide bill. No person."
+}

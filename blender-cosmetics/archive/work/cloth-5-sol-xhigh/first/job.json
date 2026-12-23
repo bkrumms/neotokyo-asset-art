@@ -1,0 +1,16 @@
+{
+  "key": "cloth/5",
+  "lane": "sol-xhigh",
+  "name": "Denim Wrap",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4924,
+    "draws": 1,
+    "materials": 1,
+    "covers": "torso",
+    "kib": 252
+  },
+  "conceptHash": "134fbad1a03940263c87193cc758eac87014ee370cb18dcc4c85a56db72ff4d9",
+  "liveHash": "aee09bb17a7472e40aa2585c1104efd6b883bb298d74fd4d35abe9b255a5c7b2"
+}

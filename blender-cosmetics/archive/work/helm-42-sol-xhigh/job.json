@@ -1,0 +1,16 @@
+{
+  "key": "helm/42",
+  "lane": "sol-xhigh",
+  "name": "Antler Kabuto",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6672,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 281
+  },
+  "conceptHash": "d6267c702947677d67a518acb35bac06dfd48caab2ca39eb74227a48fb175978",
+  "liveHash": "02b5e4384a9c6ff69fcd60c6a288d432bfced102a5c0f6b1338e3ce4ff5f8f43"
+}

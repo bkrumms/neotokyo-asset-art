@@ -1,0 +1,16 @@
+{
+  "key": "helm/40",
+  "lane": "sol-xhigh",
+  "name": "Gilded Skull",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4118,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 141
+  },
+  "conceptHash": "f6f576a00abd2e0bd3a5ffab5bb543c4bfe27a52918779cda9aa0b98529659d5",
+  "liveHash": "e9871f7e420261f472191cd2d2b164f1efcdd104f215e309976b94e476caa37e"
+}

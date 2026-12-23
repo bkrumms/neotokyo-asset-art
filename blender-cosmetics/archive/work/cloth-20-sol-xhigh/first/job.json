@@ -1,0 +1,16 @@
+{
+  "key": "cloth/20",
+  "lane": "sol-xhigh",
+  "name": "Prism Tank",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4922,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 271
+  },
+  "conceptHash": "650bcd18b6af6fc0de6429040e61cf52f7c04fdc7b044bcc70eaeb6267f2c788",
+  "liveHash": "0d084af1073d27f45141fe1802ef95e1d34ce0d9190d2d3eae6f821a5d670b96"
+}

@@ -1,0 +1,18 @@
+{
+  "key": "weapon/1",
+  "lane": "arsenal",
+  "name": "Pea Shooter",
+  "base": "pistol",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1420,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 131
+  },
+  "conceptHash": "4dc11e601eeabfc3a2725644aa0052cb87a6f8b1c49145499bba14289eac3bc7",
+  "liveHash": "82bf3d2b1ab8af96951146b36fcc4e3b49fa5d3530bd14506ca00f6f8bdfaec6",
+  "length": 0.74,
+  "brief": "Target 0.74 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

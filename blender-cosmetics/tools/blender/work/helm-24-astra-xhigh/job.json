@@ -1,0 +1,17 @@
+{
+  "key": "helm/24",
+  "lane": "astra-xhigh",
+  "name": "Rangefinder Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7024,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 292
+  },
+  "conceptHash": "2e8f101e907c1c81373b10bd49961acca6c2d43bb088d541e76813e448013338",
+  "liveHash": "6d40b3de140ce2860e5cf0882d2736bb598ba541a9110c9fc9b6e5d5b62cb445",
+  "brief": "Compact forest green machine rangefinder helmet with layered horizontal side blocks, small turquoise barrel optic, ruby crown stripe, wide angled pale ice glass window set proud of the face, cyan downward fins and stepped narrow charcoal muzzle bordered by red. Preserve the stepped outline and cutaway jaw."
+}

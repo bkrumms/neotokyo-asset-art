@@ -1,0 +1,16 @@
+{
+  "key": "helm/24",
+  "lane": "sol-xhigh",
+  "name": "Rangefinder Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7024,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 292
+  },
+  "conceptHash": "67832f2c182ec453644cefb20e00e4c3bb2561b09a296fc80a750ecfc062111e",
+  "liveHash": "6d40b3de140ce2860e5cf0882d2736bb598ba541a9110c9fc9b6e5d5b62cb445"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "helm/18",
+  "lane": "sol-xhigh",
+  "name": "Mint Visor Cap",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4691,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 176
+  },
+  "conceptHash": "625da98af376ed27c6c7c204d2bc4cb5433c504dada653fc3898fc475a2f5532",
+  "liveHash": "35ec81b09234ea7af1a8a23bc5162a06db74581209c9b51a6b757f20247246cc"
+}

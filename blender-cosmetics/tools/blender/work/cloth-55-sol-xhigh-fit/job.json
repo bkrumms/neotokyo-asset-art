@@ -1,0 +1,16 @@
+{
+  "key": "cloth/55",
+  "lane": "sol-xhigh-fit",
+  "name": "Solar Hunter Suit",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 15221,
+    "draws": 5,
+    "materials": 5,
+    "covers": "torso",
+    "kib": 765
+  },
+  "conceptHash": "e551108e8b869d2fa6b5c14f0d253e5eb716f4e9e9d0990d2b43d5f728d2fe15",
+  "liveHash": "c0278c3204c209d722ae4a8ea88e1f5ea62f0d07b1e9246e679d45421b000b83"
+}

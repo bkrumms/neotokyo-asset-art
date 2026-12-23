@@ -1,0 +1,16 @@
+{
+  "key": "helm/8",
+  "lane": "sol-xhigh",
+  "name": "Violet Mic Shades",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5001,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 208
+  },
+  "conceptHash": "f395bcebdd9b7df2d312ea38672ae7aa6ddd28806bbe2bd918b41fd022cdccc9",
+  "liveHash": "87525b5477192fa7b3286531a89653a14813849a2c805c98b3137d32af6756f3"
+}

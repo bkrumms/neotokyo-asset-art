@@ -1,0 +1,17 @@
+{
+  "key": "cloth/36",
+  "lane": "astra-xhigh",
+  "name": "Tide Shinobi Armor",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 13657,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 709
+  },
+  "conceptHash": "617f73b932aea4b2f797b25cbf904e8df5858ae516824f96d68d0228045e06da",
+  "liveHash": "0febb9952c80ff74141548754c8f8f318a52f8be394827e38ab8752096d3f314",
+  "brief": "Fitted shinobi torso armor. Blue teal pectoral plates split at center, angular overlapping abdominal scales, high black collar with twin blue clasps, deep violet diagonal trim and side wrap. Different shoulders, stacked dark violet edged iron blade scales on one, teal blue segments on the other. Retain diagonal scabbard, hilt and forearm guards. Complete the missing arm sections. Slim articulated silhouette, not bulky."
+}

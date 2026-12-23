@@ -1,0 +1,16 @@
+{
+  "key": "helm/2",
+  "lane": "sol-xhigh",
+  "name": "Mohawk Respirator",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3877,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 153
+  },
+  "conceptHash": "b0835c610ff6d8c7a7704973fc532dcdc3aecb259d5c9ef7c158704c9f57bb71",
+  "liveHash": "4f6ad8714d482b1ce5d0e79a85c41101f73f7ad1106f04c259b7481848a98c33"
+}

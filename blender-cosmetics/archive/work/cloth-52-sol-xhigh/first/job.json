@@ -1,0 +1,16 @@
+{
+  "key": "cloth/52",
+  "lane": "sol-xhigh",
+  "name": "Olive Ranger Plate",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 15045,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 768
+  },
+  "conceptHash": "0371554c09a3bd369071054660f707afb6e5d1a4e908eebbe9bd9509c46fb17e",
+  "liveHash": "8a910dafd2be99f7935267106e0c2b3c47d72014eed688dc667c896bc95f1a00"
+}

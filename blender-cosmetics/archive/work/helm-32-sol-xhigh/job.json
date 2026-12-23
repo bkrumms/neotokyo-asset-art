@@ -1,0 +1,16 @@
+{
+  "key": "helm/32",
+  "lane": "sol-xhigh",
+  "name": "Crystal Spire Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5316,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 222
+  },
+  "conceptHash": "db9e2c71b15c0336eccf577ca85082b0ef72f2d750b0a6f6db292315fef50a96",
+  "liveHash": "d85c4c38550346333a58f29b6c60872d6cc36b0859dd8191ac534e28422a0664"
+}

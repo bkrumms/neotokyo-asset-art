@@ -1,0 +1,16 @@
+{
+  "key": "helm/50",
+  "lane": "sol-xhigh",
+  "name": "Obsidian Breather",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5518,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 229
+  },
+  "conceptHash": "e2a6917cf99a5bee1a6ee3be8fc4740dc99429a6ec76e4a3f8fd744ac127d7a8",
+  "liveHash": "67ea5220aa6844aedcd1dfc5848a02eb453fb0d4a885c7c45b6042ab7dc28780"
+}

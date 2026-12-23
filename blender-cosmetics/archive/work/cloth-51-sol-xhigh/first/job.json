@@ -1,0 +1,16 @@
+{
+  "key": "cloth/51",
+  "lane": "sol-xhigh",
+  "name": "Ranger Crossbelt",
+  "base": "vest",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5678,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 275
+  },
+  "conceptHash": "68daa48cdd0741a6c1157e39800065236a517c4920a973315eb0fb2653e57b41",
+  "liveHash": "e2671a3f70251bc33841377a68787b7f6b762cc8250429fccc1ce7ab59bf2078"
+}

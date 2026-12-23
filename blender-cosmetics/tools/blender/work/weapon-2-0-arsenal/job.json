@@ -1,0 +1,18 @@
+{
+  "key": "weapon/2-0",
+  "lane": "arsenal",
+  "name": "Rolled Up Newspaper",
+  "base": "knife",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3312,
+    "draws": 1,
+    "materials": 1,
+    "covers": null,
+    "kib": 121
+  },
+  "conceptHash": "28654d7f27e2f81ba0e33e9f0be0402b37fe04d3424783d507b1d229b6b98115",
+  "liveHash": "edddb3af7b04af33a0f3e4ea36349e8412c18bcc8610fab6078945bc1431bcb1",
+  "length": 0.81,
+  "brief": "Target 0.81 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

@@ -1,0 +1,18 @@
+{
+  "key": "weapon/13",
+  "lane": "arsenal",
+  "name": "Super Shotgun",
+  "base": "rifle",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 2788,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 256
+  },
+  "conceptHash": "3c33e61d1292f2290e9c67ec59b40a0f8450ae2d2847cb88e5aab74a75f6db72",
+  "liveHash": "e6005b9dd437ee21a87f3849240fa6f575ccc7322b93786a2d63fa73ca727cd6",
+  "length": 1.38,
+  "brief": "Target 1.38 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

@@ -1,0 +1,17 @@
+{
+  "key": "helm/51",
+  "lane": "astra-xhigh",
+  "name": "Windswept Gold Locks",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1939,
+    "draws": 1,
+    "materials": 1,
+    "covers": "hair",
+    "kib": 62
+  },
+  "conceptHash": "b7309272ad8c33521a17ffb50a8c166a6aec8ec7ee7b4237ce57832616b027cf",
+  "liveHash": "1e7dc7ac89448907ffb44831aabe775e54980b20a1b61171d06cb1eafe844f10",
+  "brief": "A fitted leaf-green cloth stocking cap with folded seam and a long taper flopped back over windblown blond hair. Preserve the exact swept fan of gold locks, long pointed side bangs and little dangling turquoise earring from the icon. Hair visible under cap, original hair accessory only."
+}

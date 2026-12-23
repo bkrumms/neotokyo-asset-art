@@ -1,0 +1,16 @@
+{
+  "key": "cloth/4",
+  "lane": "sol-xhigh",
+  "name": "Indigo Cowl Top",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3394,
+    "draws": 1,
+    "materials": 1,
+    "covers": "torso",
+    "kib": 178
+  },
+  "conceptHash": "22e6b43764ed9c570cf9b1a5fdff5759ac8725224583667ce240d46281f06bf0",
+  "liveHash": "3e626dd45505f85e0a25fe53798445ee6b1921942668731a59b7c0756a742455"
+}

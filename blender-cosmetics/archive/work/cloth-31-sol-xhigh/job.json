@@ -1,0 +1,16 @@
+{
+  "key": "cloth/31",
+  "lane": "sol-xhigh",
+  "name": "Pearl Core Plate",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 13021,
+    "draws": 5,
+    "materials": 5,
+    "covers": "torso",
+    "kib": 643
+  },
+  "conceptHash": "0c32f95681d8aa191506c0bb20b825ba626a99cacc0a856cceead629c98c2f78",
+  "liveHash": "0d5bf91aeef1369f5cb61b27fc319900ac14a315730d7593727e2deed4fdbd8d"
+}

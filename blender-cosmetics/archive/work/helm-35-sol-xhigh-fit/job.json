@@ -1,0 +1,16 @@
+{
+  "key": "helm/35",
+  "lane": "sol-xhigh-fit",
+  "name": "Rustbone Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3070,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 94
+  },
+  "conceptHash": "38ddf9cba8521ed1b75f54a04814a70c25a9e22a60110ad7f6c7887abc8d017a",
+  "liveHash": "18082693b7918181599cf734bf4882c034d618dde70ae216db3f1f2dd605e62c"
+}

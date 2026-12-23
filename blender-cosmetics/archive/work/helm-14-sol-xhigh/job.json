@@ -1,0 +1,16 @@
+{
+  "key": "helm/14",
+  "lane": "sol-xhigh",
+  "name": "Bitzball Comms Cap",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7571,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 315
+  },
+  "conceptHash": "8a4465a6f8046703d253f39e90e738879e71b837edfec714199c419eb23b2302",
+  "liveHash": "4c777d13738e58d5a151647a91833867cd8c3f0f2a31cb7e446d3b3ab9a5c7c1"
+}

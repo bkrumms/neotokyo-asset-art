@@ -1,0 +1,16 @@
+{
+  "key": "helm/16",
+  "lane": "sol-xhigh",
+  "name": "Color Bar CRT",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3156,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 148
+  },
+  "conceptHash": "2f333b72d6c451cb7fe3525876990ffbc2aeea0720fed5120aba655644fe701e",
+  "liveHash": "8f26f4a53683f8476764537a3df136e53ced6944f8eefc12fe243034b437b8e7"
+}

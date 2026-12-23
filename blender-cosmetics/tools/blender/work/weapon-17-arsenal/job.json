@@ -1,0 +1,18 @@
+{
+  "key": "weapon/17",
+  "lane": "arsenal",
+  "name": "Golden Sock",
+  "base": "saber",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 380,
+    "draws": 1,
+    "materials": 1,
+    "covers": null,
+    "kib": 16
+  },
+  "conceptHash": "7422e0ed750b8bebe5fa0e71036c69b7a78c1471cf4766cc9dd322a14351c33d",
+  "liveHash": "a67ecc5f2b50af6e37aa5ddb5b451fdc3740aa6771dd89d9e485400a21d16a38",
+  "length": 0.89,
+  "brief": "Target 0.89 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

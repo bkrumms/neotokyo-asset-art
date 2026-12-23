@@ -1,0 +1,18 @@
+{
+  "key": "weapon/12",
+  "lane": "arsenal",
+  "name": "Missile Launcher",
+  "base": "cannon",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1956,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 179
+  },
+  "conceptHash": "13b3f4f31fd738dd1b1f14c8254f23a8008f13ad9a87dad57934b6c4a57579b9",
+  "liveHash": "efad08f4827b4c223e7e5c779f5447ee608632536e5c8ba047ebc5cf20692a0e",
+  "length": 1.55,
+  "brief": "Target 1.55 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

@@ -1,0 +1,19 @@
+{
+  "key": "weapon/5-0",
+  "lane": "arsenal",
+  "geometrySource": "weapon-5-0-sol-xhigh",
+  "name": "Street Sword",
+  "base": "saber",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 678,
+    "draws": 4,
+    "materials": 4,
+    "covers": null,
+    "kib": 75
+  },
+  "conceptHash": "5a47727b17c22a15c2ba94f5e63b61a19c7c99d7efa9e503ac6e9a6c0a00169b",
+  "liveHash": "ec9247611fae8adc41bfaffbfad98ee559d055d9f8e369a118a4eedd22a5e595",
+  "length": 1.3,
+  "brief": "Target 1.3 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

@@ -1,0 +1,17 @@
+{
+  "key": "helm/43",
+  "lane": "astra-xhigh",
+  "name": "Crimson Oni Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4686,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 149
+  },
+  "conceptHash": "504b2020554910b3d4eec6dda3d1eddcb9136d85a3a43dfb9b17291d981357ac",
+  "liveHash": "bf3809b02ed0a4c9a2014831a1b4bfede0777260585d344fa32777cccf387bf0",
+  "brief": "Traditional crimson oni face mask. Pair of swept wine-red sharp horns, ridged furrowed brows over golden narrow eyes, sculpted projecting nose, broad flaring curled cheeks, carved snarl with two gold tusks and exposed dark teeth. Black and silver swept hair and tied cords behind. Tapered angular chin, open-backed mask."
+}

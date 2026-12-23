@@ -1,0 +1,16 @@
+{
+  "key": "helm/38",
+  "lane": "sol-xhigh-fit",
+  "name": "Carved Totem Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1708,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 78
+  },
+  "conceptHash": "0d4078e09cd0d1ec2b947ad3211faa247228f275997418e5d25ae4a28624e484",
+  "liveHash": "c846a15ecce6d9591ac89bd4b48855d0a791f3f5ec34640cd65ba982fa49f699"
+}

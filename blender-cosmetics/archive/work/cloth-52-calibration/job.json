@@ -1,0 +1,14 @@
+{
+  "key": "cloth/52",
+  "lane": "calibration",
+  "name": "Olive Ranger Plate",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 15045,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 768
+  }
+}

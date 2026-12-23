@@ -1,0 +1,16 @@
+{
+  "key": "cloth/22",
+  "lane": "sol-xhigh",
+  "name": "Amethyst Waist Wrap",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7922,
+    "draws": 3,
+    "materials": 3,
+    "covers": "legs",
+    "kib": 366
+  },
+  "conceptHash": "418fb9648c7861244bf74bdc5c30a83641d2b52db0f1f599f7ec4d111eaed1e7",
+  "liveHash": "5b504e986054ca27b7ff6cc21bb1c3db0e5974646abd5e26258022fd4d201633"
+}

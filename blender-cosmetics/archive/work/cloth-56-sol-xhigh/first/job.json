@@ -1,0 +1,16 @@
+{
+  "key": "cloth/56",
+  "lane": "sol-xhigh",
+  "name": "Denim Overalls",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6206,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 306
+  },
+  "conceptHash": "b66c4e1cada7443a3618779a3c3a9842a5febfc91df1060d98b8f398467a9133",
+  "liveHash": "c692d184d4b83b407410b193fd190af9233ad19796ecb725f3d23a46790b5b9f"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "helm/19",
+  "lane": "sol-xhigh",
+  "name": "Safety Shield",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6999,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 284
+  },
+  "conceptHash": "aabbee81fd8a5501e904f941f3ea3b65ed71ae4ef2513059d14d987836fbd09f",
+  "liveHash": "e836bec75680a5b77031cce71f8b32e6cf9cac695d2160352196727bedfda232"
+}

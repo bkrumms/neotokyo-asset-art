@@ -1,0 +1,16 @@
+{
+  "key": "cloth/53",
+  "lane": "sol-xhigh",
+  "name": "Reactor Assault Suit",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 16709,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 887
+  },
+  "conceptHash": "ecc1974f2df4c041f508d6e334a4c94c892b4625ae55a4d585d3321196250461",
+  "liveHash": "a301aff9cf471c183cf112c3363ab451887c0cfe6eb9a36837b54df2f0c9af53"
+}

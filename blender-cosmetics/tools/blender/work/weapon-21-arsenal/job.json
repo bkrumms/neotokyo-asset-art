@@ -1,0 +1,18 @@
+{
+  "key": "weapon/21",
+  "lane": "arsenal",
+  "name": "Energy Sword",
+  "base": "cleaver",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 90,
+    "draws": 4,
+    "materials": 4,
+    "covers": null,
+    "kib": 18
+  },
+  "conceptHash": "465d84bd7eddf2f553c641a2ee45c437937646a213c84930d335bb33bc3d0b26",
+  "liveHash": "1e4b6b173460794106c8ccc08bf614ae622c760d6eca5fc91f9703d801154c8b",
+  "length": 1.41,
+  "brief": "Target 1.41 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

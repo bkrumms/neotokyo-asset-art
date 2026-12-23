@@ -1,0 +1,17 @@
+{
+  "key": "helm/53",
+  "lane": "astra-xhigh",
+  "name": "Reactor Breath Mask",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6456,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 272
+  },
+  "conceptHash": "ddf7aa725bb61392e1042bfcb3038a6eaa60b0eb509932cdc49f3c270c6fec86",
+  "liveHash": "ac2b33ae31cda810fabff8cf96b99742d929caab4c7555a8ae630626f807c1be",
+  "brief": "Reactor Breath Mask. Follow the original icon for the deep green hood sweeping down behind the ears, stepped brow over a tall bent aqua lens with a shelf at mid-height, broad diagonal green jaw rails, twin silver edged black air ducts, raised silver louvres and clipped graphite chin. Infer the rear exhaust from the original Grok sheet."
+}

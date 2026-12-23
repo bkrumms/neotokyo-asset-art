@@ -1,0 +1,16 @@
+{
+  "key": "cloth/10",
+  "lane": "sol-xhigh",
+  "name": "Ammo Chest Rig",
+  "base": "vest",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7313,
+    "draws": 5,
+    "materials": 5,
+    "covers": "torso",
+    "kib": 366
+  },
+  "conceptHash": "e9fbcb169695ce280bba7cc71347540b6188d3daee77131a9925fef6285099b1",
+  "liveHash": "88e62417ca8a6a6f93be3ae763f5a7ef18a273a1ae620186a60f1f0717e30d7f"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "helm/37",
+  "lane": "sol-xhigh",
+  "name": "Orbit Pilot Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6818,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 258
+  },
+  "conceptHash": "94d08acb19fbcad73ea0e20baa93c06cb0f28253468d8f8dbd86c5433a57f4ec",
+  "liveHash": "87276e2eef61799af2d8996deac4b3c39bdd2d95049a735d9cb1cb0f4c28a844"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "cloth/33",
+  "lane": "sol-xhigh",
+  "name": "Lime Track Jacket",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6726,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 345
+  },
+  "conceptHash": "70f14ab6801ffaa9fe8986c9af8d0e9e62c1fa34dde3fec1f22d2c6b5135dab1",
+  "liveHash": "da34592b39b47d76326daf1ca5dea1e43a472eeaf95baae19fb67602253fa596"
+}

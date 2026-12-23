@@ -1,0 +1,16 @@
+{
+  "key": "cloth/14",
+  "lane": "sol-xhigh",
+  "name": "Midnight Dress Blues",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7211,
+    "draws": 2,
+    "materials": 2,
+    "covers": "torso",
+    "kib": 373
+  },
+  "conceptHash": "b852edfc8000fbe622fe60f70ef513824b5d9f927b651761590c840d17141d5f",
+  "liveHash": "08042431db20b9e873de548ba4323fdac5693440f6c1de59b1f26cd37748bcb2"
+}

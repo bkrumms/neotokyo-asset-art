@@ -1,0 +1,16 @@
+{
+  "key": "helm/45",
+  "lane": "sol-xhigh",
+  "name": "Starcrest Mech Helm",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6092,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 259
+  },
+  "conceptHash": "429f167e335a0ef3b77a3570a4eec2d77c056b745a6ee4d7e89b01066d3ec623",
+  "liveHash": "7cbc2979c1d56932fc91e2372bcc87ecc6bdda42dd1625de2140760c6184559c"
+}

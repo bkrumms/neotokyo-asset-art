@@ -1,0 +1,16 @@
+{
+  "key": "helm/1",
+  "lane": "sol-high",
+  "name": "Rose Motocross Helm",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5980,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 251
+  },
+  "conceptHash": "eb0d2ade8400b4fdf255e51deaf07f5f4d979683f8a84676c69021af4a2b5a5e",
+  "liveHash": "712fb202b8d227a803a3480518c5d1fc82920abcb1634f0440479fe73a19e356"
+}

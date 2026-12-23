@@ -1,0 +1,17 @@
+{
+  "key": "helm/8",
+  "lane": "astra-xhigh",
+  "name": "Violet Mic Shades",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5001,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 208
+  },
+  "conceptHash": "1554d0b45fd355e592a88cf3be25877720f992165ace841f6e33c1197a82a67f",
+  "liveHash": "87525b5477192fa7b3286531a89653a14813849a2c805c98b3137d32af6756f3",
+  "brief": "Auburn spiky windswept hair, overlapping fine points swept high and back. Open headset with a narrow flat blue-violet transparent sunglass lens and bent indigo boom ending in a box mic. Hair silhouette and dark teal hinge inset from icon. No helmet or face."
+}

@@ -1,0 +1,17 @@
+{
+  "key": "helm/14",
+  "lane": "astra-xhigh",
+  "name": "Bitzball Comms Cap",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7571,
+    "draws": 5,
+    "materials": 5,
+    "covers": "hair",
+    "kib": 315
+  },
+  "conceptHash": "9834e6f80f0600406d413ff220da33187f751a242e4868896816e6f84abf68b6",
+  "liveHash": "4c777d13738e58d5a151647a91833867cd8c3f0f2a31cb7e446d3b3ab9a5c7c1",
+  "brief": "Wide angular forest green BITZBALL sports headband and comms visor with long flat tapering side extending well behind head like icon. Open crown and sharp flat planes. Pale mint stepped narrow brow, broad black projecting flat bill over short turquoise glass, thin pointed glass lip, curved violet boom with purple mic. No round cap."
+}

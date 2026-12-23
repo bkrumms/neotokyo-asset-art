@@ -1,0 +1,17 @@
+{
+  "key": "cloth/22",
+  "lane": "astra-xhigh",
+  "name": "Amethyst Waist Wrap",
+  "base": "rags",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7922,
+    "draws": 3,
+    "materials": 3,
+    "covers": "legs",
+    "kib": 366
+  },
+  "conceptHash": "ee2ebae735eb0911d77e135ac5c616fb8542fd23e8bf02767fc3b17ba3671d20",
+  "liveHash": "5b504e986054ca27b7ff6cc21bb1c3db0e5974646abd5e26258022fd4d201633",
+  "brief": "Pants ONLY. Dark charcoal loose trousers with readable divided legs, vertical pleats and tapered cuffs. Wide overlapping lilac-blue pale sash wrapped around waistband ABOVE segmented dark belt with blue rectangular studs and large offset faceted amethyst buckle with diagonal glint. Bare waistband opening, no torso, shirt, skirt, cape, armor or shoes."
+}

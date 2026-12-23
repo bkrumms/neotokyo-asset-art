@@ -1,0 +1,16 @@
+{
+  "key": "helm/26",
+  "lane": "sol-xhigh",
+  "name": "Triple Lens Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6612,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 276
+  },
+  "conceptHash": "dfa56644892f1093b2977d00d62f687f52ddeb0475202c71e0f84d4cdfe656d3",
+  "liveHash": "4c5a5933f4f13f70384ccadaa4cbc0ec5c62bb5f888305618a4a3ea0e368fc63"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "helm/25",
+  "lane": "sol-xhigh",
+  "name": "Uplink Antenna Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 8624,
+    "draws": 6,
+    "materials": 6,
+    "covers": "head",
+    "kib": 361
+  },
+  "conceptHash": "c92b676bd7e85025a2e6ffaa30cfb7b7473c126c1a760743be6380144e226f1c",
+  "liveHash": "eb922b2f7759d47976dac98b2f85232f86a04d3df6f6a36801a56ff1e275f6b9"
+}

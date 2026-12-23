@@ -1,0 +1,16 @@
+{
+  "key": "cloth/37",
+  "lane": "sol-xhigh-fit",
+  "name": "Citadel Mech Frame",
+  "base": "aegis",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 14621,
+    "draws": 4,
+    "materials": 4,
+    "covers": "torso",
+    "kib": 772
+  },
+  "conceptHash": "24c192cb291e830f2667934b981329fac11b55c1d58ef7d319cef022cfdf2902",
+  "liveHash": "96d953fa4dd6d4ff70570300066cce2ab63432e7c17c1920eeaa177c249a6cc9"
+}

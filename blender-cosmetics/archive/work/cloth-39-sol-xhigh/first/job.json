@@ -1,0 +1,16 @@
+{
+  "key": "cloth/39",
+  "lane": "sol-xhigh",
+  "name": "Orbital Flight Suit",
+  "base": "plate",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 12329,
+    "draws": 6,
+    "materials": 6,
+    "covers": "torso",
+    "kib": 646
+  },
+  "conceptHash": "25ed051062d9d37289d5e62fa9b8f7eed467c976b523d42a9f4bd447c04b4c9c",
+  "liveHash": "51a8427d391092a9bac48d15d4c483a12b085d87b9c93bd3bc5f1e8670ce8697"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "helm/39",
+  "lane": "sol-xhigh",
+  "name": "Chrome Skull",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4118,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 141
+  },
+  "conceptHash": "0e26204e38b2e1ed83e634cb890949adb5e22af5e4e9deea55dbad2c0a158ab9",
+  "liveHash": "96979115f349a87a98018a290aa721970f502a1191175b3027c3697e44dc5da8"
+}

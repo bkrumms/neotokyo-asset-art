@@ -1,0 +1,18 @@
+{
+  "key": "weapon/3",
+  "lane": "arsenal",
+  "name": "Brass Knuckles",
+  "base": "knife",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 780,
+    "draws": 2,
+    "materials": 2,
+    "covers": null,
+    "kib": 71
+  },
+  "conceptHash": "e124630e76199158d3c9687f9f90adcd989fe8215ebb0349328f1885d3c92300",
+  "liveHash": "20c43ca6b1da9946636d8b413dfb361994bffc56613d29ceb70b9428187c0261",
+  "length": 0.42,
+  "brief": "Target 0.42 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

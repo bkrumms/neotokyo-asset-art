@@ -1,0 +1,17 @@
+{
+  "key": "helm/23",
+  "lane": "astra-xhigh",
+  "name": "Silver Hoplite Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5224,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 217
+  },
+  "conceptHash": "8eb8f6dfecc6df1e7956ccbb6e27f7a5655a11550ae744211a59026feb7693a4",
+  "liveHash": "2b986b40440bcd131a76b05cc5e545c44f090ced9b6e6d77917d639559079889",
+  "brief": "Medieval silver close helm for a knight. Pointed angular bevor and sharp projecting nose, hinged fluted silver faceplate with narrow cyan eye slit, deep blue steel side pivot and nape lames. Thin tall swept red segmented crest along ridge. Preserve icon. No classical open face."
+}

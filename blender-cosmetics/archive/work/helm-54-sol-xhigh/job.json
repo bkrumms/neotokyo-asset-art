@@ -1,0 +1,16 @@
+{
+  "key": "helm/54",
+  "lane": "sol-xhigh",
+  "name": "Horned Bone Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3610,
+    "draws": 2,
+    "materials": 2,
+    "covers": "head",
+    "kib": 124
+  },
+  "conceptHash": "061b139e0399d9b4676b52f945553eb59436a74989fcf647ab08be22959ffcb0",
+  "liveHash": "10ab88e86745c1488663295b4d672a968c38536c665bce291a175aa82bb3c650"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "cloth/3",
+  "lane": "sol-xhigh",
+  "name": "Orchid Blazer",
+  "base": "coat",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6418,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 311
+  },
+  "conceptHash": "e7b6875046cac745235fbd74dfee5205bcd06b384dcb51c83670b84837d6974a",
+  "liveHash": "61d3f1aa7924ba135cc834e42fa8f0ff0f280eaecfd3ef479b48e54b18ab7365"
+}

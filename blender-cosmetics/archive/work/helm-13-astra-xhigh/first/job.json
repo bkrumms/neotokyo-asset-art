@@ -1,0 +1,17 @@
+{
+  "key": "helm/13",
+  "lane": "astra-xhigh",
+  "name": "Bitzball Sunshield",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4601,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 177
+  },
+  "conceptHash": "d0493842dfd70d28264c34f8a0947dd7644b27c3591778c85728bd1ec6ec0304",
+  "liveHash": "25863fdb886bf1d51dbaefa57ca0858b452c0e60cb83a2c872a586a9e7d6171b",
+  "brief": "White BITZBALL on broad burnt orange side panel. Open top sports sunshield, NO dome. Extra LONG nearly straight rectangular extension backwards behind the head, square flared rear end dropping to pointed dark brown lower lip like icon. Pale orange brow, huge tapered deep purple glossy glass front shield with blue chin rim. Show whole long tail."
+}

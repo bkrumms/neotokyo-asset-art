@@ -1,0 +1,17 @@
+{
+  "key": "helm/20",
+  "lane": "astra-xhigh",
+  "name": "Cyclops Raptor Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6424,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 266
+  },
+  "conceptHash": "168996a8363d105a425eb350bd095058debac256cd9304379291615464b82e28",
+  "liveHash": "e1d519060a3fcc58a2a06c75f6adf9b7fe8a165292e46e1979ff7defefaf1a02",
+  "brief": "Asymmetrical, swept black and violet mechanical raptor mask. ONE prominent circular cyan telescopic monocular lens at end of extended brow. Side cutout with red secondary inset and green rear cable. Long stepped plum beak with pointed chin, tiny vents, deep negative spaces. No round helmet or centered flat disc."
+}

@@ -1,0 +1,16 @@
+{
+  "key": "helm/13",
+  "lane": "sol-xhigh",
+  "name": "Bitzball Sunshield",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4601,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 177
+  },
+  "conceptHash": "9e3b2fe9894aa0252f93eb2725818bf6ee69820a45849d8847547943b98f86d2",
+  "liveHash": "25863fdb886bf1d51dbaefa57ca0858b452c0e60cb83a2c872a586a9e7d6171b"
+}

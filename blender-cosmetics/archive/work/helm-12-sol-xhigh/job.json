@@ -1,0 +1,16 @@
+{
+  "key": "helm/12",
+  "lane": "sol-xhigh",
+  "name": "Bitzball Guard Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3849,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 158
+  },
+  "conceptHash": "ff3577ef210e43af3732b122af982f09e6d9b4aa09c343dc06a5df85a04cf8c1",
+  "liveHash": "74288d7c342cf3d9cbb31cb4ad776cd6656a6d427144265594cdbe086b2ff18d"
+}

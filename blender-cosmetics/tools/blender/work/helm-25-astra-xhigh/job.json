@@ -1,0 +1,17 @@
+{
+  "key": "helm/25",
+  "lane": "astra-xhigh",
+  "name": "Uplink Antenna Helm",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 8624,
+    "draws": 6,
+    "materials": 6,
+    "covers": "head",
+    "kib": 361
+  },
+  "conceptHash": "45adca8c384f78609066f35aa2e5d05b7a3a2eb688d0328b84a225756eaac730",
+  "liveHash": "eb922b2f7759d47976dac98b2f85232f86a04d3df6f6a36801a56ff1e275f6b9",
+  "brief": "Olive green angular comms helmet with paired square ear hinges, ONE very tall gold blade antenna mounted at rear side, small binocular cyan and red sensor box raised on stem above forehead. Ice blue trapezoidal window, dark projecting chin with vertical gold border, teal grille. Preserve asymmetry."
+}

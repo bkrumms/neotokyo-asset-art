@@ -1,0 +1,16 @@
+{
+  "key": "helm/5",
+  "lane": "sol-xhigh",
+  "name": "Crimson Faceplate",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3684,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 135
+  },
+  "conceptHash": "0f8a8b7247fed53a38d00df00c099fe246dee9699c702bc91dc126c202ecdf53",
+  "liveHash": "d385cc15bbae0aa9002df29617f2a0c6cc5832b8b3d20d72c19e41542dbb4dae"
+}

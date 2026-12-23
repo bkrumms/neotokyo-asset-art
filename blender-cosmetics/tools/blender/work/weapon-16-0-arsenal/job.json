@@ -1,0 +1,18 @@
+{
+  "key": "weapon/16-0",
+  "lane": "arsenal",
+  "name": "Light Saber",
+  "base": "blade",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1220,
+    "draws": 2,
+    "materials": 2,
+    "covers": null,
+    "kib": 51
+  },
+  "conceptHash": "6796eca7f08824eec540113b05dddf8c1d9204881f80dc01845169a71fcd8ccf",
+  "liveHash": "c08ae1b273bc695aa9f52533e06ce36aa85cce98b9d1393d8501a020e5ae978d",
+  "length": 1.49,
+  "brief": "Target 1.49 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

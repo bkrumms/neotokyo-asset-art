@@ -1,0 +1,16 @@
+{
+  "key": "cloth/19",
+  "lane": "sol-xhigh",
+  "name": "Gold Panel Jacket",
+  "base": "vest",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 8670,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 396
+  },
+  "conceptHash": "558db71c18d9cddfbdd4a528c4b59c9a1b0fca5ce2bf155b1fa75fbf9b173a64",
+  "liveHash": "ee9f362cc2e795f97d5c838f5555c52dbca241b26239860bf9c0d17e6639db64"
+}

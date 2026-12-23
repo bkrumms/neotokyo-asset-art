@@ -1,0 +1,17 @@
+{
+  "key": "helm/54",
+  "lane": "astra-xhigh",
+  "name": "Horned Bone Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3610,
+    "draws": 2,
+    "materials": 2,
+    "covers": "head",
+    "kib": 124
+  },
+  "conceptHash": "60ad30eab1421d819c0d5096e15a5a4b1fea92ce39f06fd9a2ffdd43eb561b38",
+  "liveHash": "10ab88e86745c1488663295b4d672a968c38536c665bce291a175aa82bb3c650",
+  "brief": "Horned Bone Mask. Exact elongated ivory bone face with deep dark recessed swept slits, two painted crimson lightning streaks descending from the brow through each eye and cheek, narrow blade nose and knifelike interleaving zigzag bone teeth. Slim pointed face, squared off small chin. Two skeletal horns on each side form very distinctive OPEN angular lightning-bolt shapes with ivory beveled facets and sharp low tips. Follow the exact white folded shapes including the negative space behind the horns. Preserve asymmetry from foreshortening. The left edge of the icon shows the cheek tilted toward the viewer. Dark auburn fastening tufts behind. No spherical head underneath, no black face, no separate round helmet or visor, no generic devil horns. The side profile needs clear depth at each break."
+}

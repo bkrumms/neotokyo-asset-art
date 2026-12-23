@@ -1,0 +1,16 @@
+{
+  "key": "cloth/2",
+  "lane": "sol-xhigh-fit",
+  "name": "Blue Moto Jacket",
+  "base": "vest",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5826,
+    "draws": 3,
+    "materials": 3,
+    "covers": "torso",
+    "kib": 300
+  },
+  "conceptHash": "3b04d074665ee4cbbc590656e9bc9732eb354c1ed1e51c8662adea2822d29562",
+  "liveHash": "c69364b3a62d3120bbda8172890499127ce163cf18211c75bd216309d01d2456"
+}

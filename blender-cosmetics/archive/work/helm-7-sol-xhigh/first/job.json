@@ -1,0 +1,16 @@
+{
+  "key": "helm/7",
+  "lane": "sol-xhigh",
+  "name": "Sage Scanner Visor",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 5113,
+    "draws": 6,
+    "materials": 6,
+    "covers": "hair",
+    "kib": 209
+  },
+  "conceptHash": "f1db87f11bbea34d66985f9518dfcfb27377205f4ff5c2f78ee1ca2650242733",
+  "liveHash": "5be167ca5daa5fb3f9c2b468ebf835d97d39366004d79e5d307aed0eda779d2a"
+}

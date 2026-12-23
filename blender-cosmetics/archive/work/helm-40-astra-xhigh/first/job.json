@@ -1,0 +1,17 @@
+{
+  "key": "helm/40",
+  "lane": "astra-xhigh",
+  "name": "Gilded Skull",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4118,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 141
+  },
+  "conceptHash": "be3e9567f8485236cefea75163f09828f0d16a85bb948b37949359e69f3a0278",
+  "liveHash": "e9871f7e420261f472191cd2d2b164f1efcdd104f215e309976b94e476caa37e",
+  "brief": "Bright antique gold mechanical skull. Sharp overhanging brow and deep ruby eye sockets with small bright red eyes, hollow triangular nose, prominent malar arches and individually carved double rows of tiny teeth. Open gaps beside narrow floating mandible on visible round pivots. No rounded face guard."
+}

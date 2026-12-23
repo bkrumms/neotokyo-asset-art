@@ -1,0 +1,18 @@
+{
+  "key": "weapon/10",
+  "lane": "arsenal",
+  "name": "Long Rifle",
+  "base": "rifle",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 320,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 37
+  },
+  "conceptHash": "830c7df666b0c696a52f8760a4cd3ba9f5cf14a253c7ebccc61cbebc12bc84ea",
+  "liveHash": "59cf60f52b53042c635824ab3408fd1db395745497bccdf19cdf043be89938f4",
+  "length": 1.38,
+  "brief": "Target 1.38 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

@@ -1,0 +1,18 @@
+{
+  "key": "weapon/9-0",
+  "lane": "arsenal",
+  "name": "Cyber Katana",
+  "base": "blade",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 662,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 33
+  },
+  "conceptHash": "25e0c1898a3fe3490f39bf0d05762273d48726bc46bcb05478ef856e8a86a5fd",
+  "liveHash": "74e0d5baa2098dcf836913bde73a17d4d89b57dae963451e91730b41d85c8042",
+  "length": 1.56,
+  "brief": "Target 1.56 units end to end along Y. Center the palm at the origin. Keep hand-sized grips and enlarge the striking or barrel end."
+}

@@ -1,0 +1,17 @@
+{
+  "key": "helm/39",
+  "lane": "astra-xhigh",
+  "name": "Chrome Skull",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4118,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 141
+  },
+  "conceptHash": "03974b60fdffca26ea390701695e008d9b1a3e9aa08976b136ac2ee90d7bd0e7",
+  "liveHash": "96979115f349a87a98018a290aa721970f502a1191175b3027c3697e44dc5da8",
+  "brief": "Chrome Skull. Match this exact thin angular blue-silver chrome robot skull facing right. Tall, narrow, menacing, FLAT CUT TOP, beveled stepped steel forehead ridge and deep indented dark temple with an angular side bracket. Cold cyan polished metal highlights and navy reflected edges. TWO small brilliant red optical pinpoints in black mechanical sockets under a sharp overhanging brow. Hollow triangular nose. Prominent sharp projecting cheek ridges and deep open cutaway sides. A long slim separate articulated silver jaw, narrow double row of many small machined teeth, recessed pistons and struts down the sides, square projecting chin block, stacked black steel nape. No round helmet cap, cartoon grin, googly eyes or bulbous cranium. Preserve the icon proportions, planes and mechanical construction."
+}

@@ -1,0 +1,16 @@
+{
+  "key": "helm/17",
+  "lane": "sol-xhigh",
+  "name": "Rose Shades & Teal Pompadour",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3329,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 123
+  },
+  "conceptHash": "ceb05037b3d7b5bc7023f5cba3cbce31c6335f3e98578ae9a6ca6cbf2ca51264",
+  "liveHash": "b7cc16f8de6590c46d724e50843d2cceb7aef005babdd6f7edd7d2f472b0ba46"
+}

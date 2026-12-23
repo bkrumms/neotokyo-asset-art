@@ -1,0 +1,45 @@
+{
+  "technical": {
+    "triangles": 8422,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 357
+  },
+  "signature": {
+    "inputs": {
+      "job.json": "3f26712c1aaa747c34c1e066cf3ec6b0bc0f07d8f8f5610a145a7ce44d75fcf1",
+      "source.png": "fd2fc94be41976f54e4799c0bbb3b7df326375c7723878900021dcf84724d586",
+      "sheet.jpg": "1dd014b3de287393346e6a38de0aa5123b5bb42140e6c54c09ef9a9d7af12ff9",
+      "design.py": "8a6bfd6b9ad97f40347c3dd15bf826c4c1d39d3092a7302ba6586223269cf84d",
+      "candidate.blend": "7283b8190ac8847d0970353146e164b0fca5063fd6b3ebf11108df482520f51a",
+      "candidate.glb": "dd2af20720e59c4b54605d60f8444bcc319adc2170e13a624fba929af3025aad",
+      "front.png": "d0b71c09254f6287d54a3ac9f6f721d8f4ba22a05c176db05b37171ff664c7ea",
+      "profile.png": "2919a4c998fb29da14b40231d38e94c60a1bdc497313d5dbe26e2f6f5fdb485d",
+      "rear.png": "3686f9fa1aec3393f5da8f2f73039b5d784a010bacde9000611169850f72eee9",
+      "hero.png": "9a4d3fd28068360ebd94362b894822d6e9f335162142efc392ffc8f0c43b79da",
+      "before.png": "0e2980cae962d3a92058a65bedaf8bcd52661bfff25fabfd27b2df75a4b30f57",
+      "worn.png": "3fb89e640b3f6da38cd91ca62240b7cd1cd0a5813f12da74d86720c6f7917cf5",
+      "back.png": "7ed171ae7131c5a002db8a40b16209e76936d9c03bc0d24b02593ca8081dfd66",
+      "town-before.png": "83f6bb0b8ce8dc6858eb9cfee56821f2b02cfd6e52a45d90cea9e104065da787",
+      "town.png": "9e77755fc3f22f8821ba87a61205a064b4a2ffa1e0605b2c943d59443a6c14ba",
+      "action.png": "3593731f56f71642dd0d83c1f34f8e60dc4c632a5eef4f6cf54d59894af0cd75",
+      "action2.png": "d0a339858e94910d92435017d29ee7b52efca454451c993e52a8ccf3f119b309",
+      "action3.png": "d66cfab7a0037167968fdc130ceb573f45e7b8209506cba76060256667ac3649",
+      "eye-front.png": "094c905f4936c770ab23f51af4ba388e532e6ba14d4aaee028d5ed8e6b2d5c48",
+      "eye-left.png": "118cb1c367825862c6c3747ea7ad061f9bccea3ea06b96bd476646f5736547f1",
+      "eye-right.png": "5675cf6791b8b70ae676ae7642f2f17b0c2c47825e8e87ca27f643e234ca330d",
+      "review.html": "406912c954fe2654f5133c8f5b11015c4ab08886b9c82310b20feb5bc2a818c8"
+    },
+    "helpers": {
+      "flow/bench.py": "c7a15856f189fe81d781ca4138c6ae544a7af9f0c855bbde190d5107a624ce95",
+      "kitx.py": "984b91d899cff8f49c108ead01b76c168d74822d484e46eb0ebc017d97b462e9",
+      "build_rook.py": "c7d6d26a51419cefb7da3685332b298f1db76b3e48771b43c209f5cb9e95f7e9",
+      "weapons.py": "66b489c845c211743ee4c0e4818e6b341652e088b9f9bac8b23cd471f2e49286",
+      "concepts/cloth-52/build.py": "4e953d36df3a306803bba895ba9fd75f1eb45629cc87b7c176b4f11e5e6e772e"
+    }
+  },
+  "review": true,
+  "eyepiece": true,
+  "cuts": 3
+}

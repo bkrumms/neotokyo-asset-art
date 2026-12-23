@@ -1,0 +1,16 @@
+{
+  "key": "helm/30",
+  "lane": "sol-xhigh",
+  "name": "Jade Mane Half-Mask",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 3121,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 117
+  },
+  "conceptHash": "e1d7aadf1df35650451b36e45ea139044b91faa3a9502e5415f8f2d8a86ff709",
+  "liveHash": "78fe6bf5526e988d1ab672c6de851791de227728affeea20ba7d214ff427b0bc"
+}

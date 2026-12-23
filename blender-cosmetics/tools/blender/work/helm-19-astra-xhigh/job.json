@@ -1,0 +1,17 @@
+{
+  "key": "helm/19",
+  "lane": "astra-xhigh",
+  "name": "Safety Shield",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6999,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 284
+  },
+  "conceptHash": "e43ec458857093ff0238b7323ecfef8cf38f1b16a8c57db3956a8d6b7f0f5f9d",
+  "liveHash": "e836bec75680a5b77031cce71f8b32e6cf9cac695d2160352196727bedfda232",
+  "brief": "Safety Shield. Recreate this exact ochre gold futuristic protective cap, open below the eyes. The supplied icon looks up under the bill, face on the RIGHT. Distinct thick raised central gold hardhat rib over the amber-gold shell with clean inset dark border and two pale yellow highlights. A wide stiff flared golden bill curves from the temples and projects VERY FAR forward above the lens. Dark toasted amber underside and bright outer rolled edge. One uninterrupted CURVED cylindrical spring-green mirrored shield across both eyes with wide diagonal pale mint glints. Its lower edge is a clean arc, with no nose cut or black goggle frame. Cherry red rails climb diagonally forward from the back of each ear to the brim, with a separate red arrow fin on the crown. Deep navy hanging tall flat trapezoid ear guards with glossy cyan bevels cradled in red. The little blue tip on the far side in the icon belongs to the far cheek guard. No microphone or dangling cable. Match the color placement and proportions, pay attention to panel joints and under-brim detail. Open face, no hair."
+}

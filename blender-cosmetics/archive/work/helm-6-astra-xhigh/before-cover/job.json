@@ -1,0 +1,17 @@
+{
+  "key": "helm/6",
+  "lane": "astra-xhigh",
+  "name": "Flight Goggles",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 6545,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 264
+  },
+  "conceptHash": "8632641681ea849b7af8792bb5b4537e49b4cfa100c5b96766fda9bea4bfa238",
+  "liveHash": "69d29f2cb994862d517630178d927db452c6f64a76fb7d9889e1d999bed2a079",
+  "brief": "Light open flight goggles. Cyan blue pilot frame with sleek swept side fins, low angular peak in tangerine and pale blue over a flat deep violet lens with hanging side points and a narrow dark upper strap. Rust leather chin strap curves down to an extended padded chin cup. Keep crown open, no dome."
+}

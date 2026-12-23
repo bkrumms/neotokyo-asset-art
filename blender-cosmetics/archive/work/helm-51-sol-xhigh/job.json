@@ -1,0 +1,16 @@
+{
+  "key": "helm/51",
+  "lane": "sol-xhigh",
+  "name": "Windswept Gold Locks",
+  "base": "band",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 1939,
+    "draws": 1,
+    "materials": 1,
+    "covers": "hair",
+    "kib": 62
+  },
+  "conceptHash": "e0e14d82d115a58de6a8a950b91b807ec6eeec5c02ca42b6b3c951ecf39d9b78",
+  "liveHash": "1e7dc7ac89448907ffb44831aabe775e54980b20a1b61171d06cb1eafe844f10"
+}

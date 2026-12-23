@@ -1,0 +1,17 @@
+{
+  "key": "helm/18",
+  "lane": "astra-xhigh",
+  "name": "Mint Visor Cap",
+  "base": "visor",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4691,
+    "draws": 4,
+    "materials": 4,
+    "covers": "hair",
+    "kib": 176
+  },
+  "conceptHash": "742b6f21326b6a5060164b03d3e9529a591bc380e0bc7388fd3d3b3e08c01599",
+  "liveHash": "35ec81b09234ea7af1a8a23bc5162a06db74581209c9b51a6b757f20247246cc",
+  "brief": "Shallow angular mint cap with low sloping wedge crown and curled narrow rear point. Strong overhanging dark-edged pink and copper bill, narrow lavender shadow stripe, dark blue rectangular eye shade below with inset cyan slats and a downward point. Open face, no dome. Preserve the graphic wedge from side view."
+}

@@ -1,0 +1,16 @@
+{
+  "key": "helm/10",
+  "lane": "sol-xhigh-fit",
+  "name": "Deep Scan Optics",
+  "base": "helm",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 7496,
+    "draws": 4,
+    "materials": 4,
+    "covers": "head",
+    "kib": 313
+  },
+  "conceptHash": "c71b596e1020cae8531fa4641c95367d799299fa8ce169832d0ab86ce05f9677",
+  "liveHash": "da551cb9ba108fc456cf4da3a616abde8976e7816b14ec6fbb8ca60819cfdd3b"
+}

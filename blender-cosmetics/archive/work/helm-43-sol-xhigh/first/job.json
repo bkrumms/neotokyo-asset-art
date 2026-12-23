@@ -1,0 +1,16 @@
+{
+  "key": "helm/43",
+  "lane": "sol-xhigh",
+  "name": "Crimson Oni Mask",
+  "base": "crown",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4686,
+    "draws": 3,
+    "materials": 3,
+    "covers": "head",
+    "kib": 149
+  },
+  "conceptHash": "4a3e7567d28b2ccbc5922b6bc5900552b58b347a9432e6305c4087075dd2d893",
+  "liveHash": "bf3809b02ed0a4c9a2014831a1b4bfede0777260585d344fa32777cccf387bf0"
+}
