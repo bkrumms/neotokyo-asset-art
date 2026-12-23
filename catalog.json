@@ -3238,14 +3238,15 @@
       "motion": "tools/blender/work/weapon-20-0-melee-fit/motion.mp4",
       "return": "tools/blender/work/weapon-20-0-melee-fit/action2.png",
       "overhead": "tools/blender/work/weapon-20-0-melee-fit/action3.png",
+      "pommel": "tools/blender/work/weapon-20-0-melee-fit/pommel.png",
       "sheet": "tools/blender/work/weapon-20-0-melee-fit/sheet.jpg"
     },
     "stats": {
-      "triangles": 9916,
+      "triangles": 11650,
       "draws": 2,
       "materials": 2,
       "covers": null,
-      "kib": 409
+      "kib": 490
     }
   },
   {
