@@ -1,0 +1,19 @@
+{
+  "key": "weapon/18",
+  "lane": "full-gun",
+  "name": "Gravity Gun",
+  "base": "cannon",
+  "sheet": "sheet.jpg",
+  "baseline": {
+    "triangles": 4928,
+    "draws": 3,
+    "materials": 3,
+    "covers": null,
+    "kib": 460
+  },
+  "conceptHash": "4ef8e1306e6094ba2a0b41205ca43802a7f259e40c93495f2b7a9373e28d30ec",
+  "liveHash": "fa4843b83632970d0d6b6206830c1e57670802e0ef04a1dffc7a233904b68f46",
+  "length": 1.72,
+  "gunPose": "gravity",
+  "brief": "Reconstruct the cropped parts of the gun. Keep the trigger hand at origin. Muzzle +Y, top -Z, support hand on the +X side. The first assembly must carry gunPose and JSON supportPoint [x,y,z] in game coordinates."
+}

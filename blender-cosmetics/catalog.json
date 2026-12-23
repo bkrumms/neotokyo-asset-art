@@ -3134,14 +3134,15 @@
       "action": "tools/blender/work/weapon-18-full-gun/action.png",
       "broadside": "tools/blender/work/weapon-18-full-gun/blade.png",
       "motion": "tools/blender/work/weapon-18-full-gun/motion.mp4",
+      "emitter": "tools/blender/work/weapon-18-full-gun/emitter.png",
       "sheet": "tools/blender/work/weapon-18-full-gun/sheet.jpg"
     },
     "stats": {
-      "triangles": 23160,
+      "triangles": 27126,
       "draws": 4,
       "materials": 4,
       "covers": null,
-      "kib": 919
+      "kib": 1159
     }
   },
   {

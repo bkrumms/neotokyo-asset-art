@@ -1,31 +1,31 @@
 {
   "technical": {
-    "triangles": 23160,
+    "triangles": 27126,
     "draws": 4,
     "materials": 4,
     "covers": null,
-    "kib": 919
+    "kib": 1159
   },
   "signature": {
     "inputs": {
       "job.json": "f9612a5b7845a7488a54c4d2f56247a5bbaab9aaacc4d5f26ad62407a0498025",
       "source.png": "32f1ef73f8444d5c2f71dc5ccce76f07b78e8c5b5633eef314693b5d4afb48ee",
       "sheet.jpg": "4ef8e1306e6094ba2a0b41205ca43802a7f259e40c93495f2b7a9373e28d30ec",
-      "design.py": "78e05efc29fc9db8f2617caddba671ce9e6cc4215fd0465f0f5ecad2840e7afc",
-      "candidate.blend": "c59c77a74ac70bde5cd04958006f162b8ad43cd95550ad3af4ef0a8f9d4ac98f",
-      "candidate.glb": "86ec62c52014e91cbc546d9235eb09889b1d84f3745ce90cad3ba95f711f3427",
-      "front.png": "3808e5f07789bac2f33f86a1de5a9850b5e02153e3c95e9880f1af0210639aad",
-      "profile.png": "5df7a321af281adde364e788700ec605630e167582b13674ef2c040f336b5412",
-      "rear.png": "4b16d2ddf51e239c1876fd0a3029f6f86b21fe435a8ed4592b8dfc802f2693ff",
-      "hero.png": "75ad56c050e24bba4091c7224ac48d1216850c268c8b132029d3ee6ffbeb8d7e",
-      "before.png": "1da3050149074fea7316851a9e4f5d7ad8030f54e97b299c1c5188facd83f9df",
-      "worn.png": "6e466d5bdd829235264fa879216415055e329b40e9b7b524e511922073056ebc",
-      "back.png": "7cfa5a5ca8e62464d088cd6784ed49e1de683b6844fe5a624a07aa35c865bd9c",
-      "town-before.png": "0c9bebfa3e1b4232ff5c56ba59f97f1fd5cb5566b092c81db45d73f9144c2885",
-      "town.png": "62559b9be5b9f4aad56efbcd26404e3ebecbe308f3599af16dac4635077c7e32",
-      "action.png": "3e1204fd4c94950ccdf834a5ef81c3f9b5d615a2487a83743454e68ca03c0495",
-      "blade.png": "2a0ddcf0286a98413d2380d2d932f0448c8f5e262fc536fe64f29f064b36dc75",
-      "review.html": "988133b31c77314d9bd581ce43181a20f9acea44a91c357e7b5fde0566c21a18"
+      "design.py": "169eb30d81ef4c292b4ab85b8873a88c2dbfccc47c071adaa6e1c5cee196ca03",
+      "candidate.blend": "9ec9bdcc18a9dc7b59d383d0e520f0582bdf3fc33c8108b7a539249b28f7c404",
+      "candidate.glb": "64e0cead00d1cd361d3ce1c60d491d09a1db8c74b0939b6e7946152f39ca5ea9",
+      "front.png": "c685b7da9eca82ab3ec0e9f17685b403382cb7c3a61d1db904712e53443d0c63",
+      "profile.png": "4221bb342063fbd9cfd08147dd3f90f4d797d686827bd93210a6b2c9fd8363a4",
+      "rear.png": "262687a9c1ccf5b3b7fc79e0d34298e96dd13e63d50f7c153982fb802e3e452f",
+      "hero.png": "62ca60eaa9a7e67c18d3f928301533adda64831593f1ab22d48a6149cfd7dbad",
+      "before.png": "7558f7e84268385b436ea559897244691bbaca6e8971043fdb3565659a09029c",
+      "worn.png": "ddbd5b057ecac4c60cfcedb994b84204548ac103545a20d3bc13e7cb01382895",
+      "back.png": "b1d702acedbac0c15d1087ebe98f48c8b97286dd09c290bc71e67bd429a6ebff",
+      "town-before.png": "66d39865a8dd11e5b2f98f4da7784155f85de1cb4eecf4f39570bdb2dfc2daef",
+      "town.png": "c77e632efefc0f1705da4fdb725114b135efbc659a0560f8c3d187168919ba82",
+      "action.png": "191c43d93db04956ad6afb9b5cc744c531291543f770e4c0ff8a5087ca82f8d7",
+      "blade.png": "313548fe8df70de074567d4ea4fa7344538c5d6e7cf5ed7598fd9d6c46391895",
+      "review.html": "f9f825ccf7df34aa383b0f631d11605b36bba9379d67fdd1559bdd1b9cd864bf"
     },
     "helpers": {
       "flow/bench.py": "c7a15856f189fe81d781ca4138c6ae544a7af9f0c855bbde190d5107a624ce95",

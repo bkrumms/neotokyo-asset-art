@@ -1,19 +1,17 @@
-# Gravity Gun (weapon/18), length 1.72 m. The frame clips the field emitter.
-# Extend v=0 to -22 with a recessed lens surrounded by three pole shoes.
-# Source 106 x 159, grip (26.5,140.1). The single-weapon sheet at right
-# matches the icon, while the left view duplicates the angled side brace.
-# Registration in source pixel units (height, half depth, u range):
-# barrel tip     0-5      5      57-67
-# brace          12-40    4      1-81
-# cartridge bank 35-94   12     27-75
-# cast flange    94-108  15     23-79
-# rotary drive   108-143 17     31-105
-# curved grip    131-159  5      1-40
-# The narrow sheet elevation indicates a shallow oval cross-section, capped
-# fore and aft with machined metal holders; rear has matching gold cylinders.
-# Materials are honey brass, worn warm-gray cast metal, violet gunmetal and
-# black rubber. Signatures: flared ribbed gold canisters, hollow angled T brace,
-# and the stepped violet rotary axle with its projecting spindle.
+# Gravity Gun, weapon/18. 1.72 m end to end. The 106 x 159 icon puts
+# the rear palm at (26.5,140.1). Reinterpret the cropped T brace as one of
+# three articulated poles. Preserve the ribbed brass, diagonal rotary housing
+# and the return of the heel loop from the right-hand Grok view.
+# Cross sections in portrait pixels, +x towards the support hand:
+#                        v       center u       radius u      radius x
+# Curved armature pads -22..-9       50           34             37
+# Optical cage            17         50           13             13
+# Hinge yoke              44         50           26             19
+# Coil cassette           70         50           22             14
+# Cast rear flange       101         50           28             15
+# Rotary gearbox         119         55           18             19
+# Heel / back closure    158          7            6              6
+
 import math
 import json
 from mathutils import Vector
@@ -23,16 +21,20 @@ COVERS = None
 
 def model(K, A, shell, part, w):
     w.s = 1.51 / w.art.h
-    gun = '#454451'
-    dark = '#303039'
-    steel = '#797777'
-    trim = '#9a9690'
-    black = '#29292c'
-    brass = '#c49445'
-    brassy = '#d3a251'
-    groove = '#946423'
-    purple = '#525264'
-    purple_light = '#737184'
+    gun = '#3c4050'
+    dark = '#242431'
+    steel = '#827d78'
+    trim = '#c0b7a5'
+    black = '#23232a'
+    brass = '#c5863b'
+    brassy = '#efb957'
+    groove = '#8c4a21'
+    purple = '#484762'
+    purple_light = '#787594'
+    orange = '#d65b1b'
+    hot = '#ff650c'
+    K.R.MATERIALS['glow_induction'] = (.38, .0, hot, 2.25)
+    light = 'glow_induction'
 
     def p(u, v, x=0):
         return w.at(u, v, x)
@@ -92,34 +94,35 @@ def model(K, A, shell, part, w):
         rod((26.5,v,15),(26.5,v+.68,15),3.82,3.82,gun,n=10)
     part('Pinned port grip and rubber sleeve')
 
-    # Tight central spine. The gray separator remains visible between the
-    # gold tubes and is dovetailed into the cast base.
-    oval_profile([(39, 50, 13, 6), (42, 50, 16, 8),
-                  (92, 50, 18, 8.8), (95, 50, 19, 9.5)], dark, count=12)
+    # A split bank exposes the hot rail on both sides. Anchor the rails and
+    # the tension rods in both castings so none of the coil ends hang free.
+    oval_profile([(40,50,16,10),(47,50,20,11),(95,50,20,11)],dark,count=12)
     for side in (-1,1):
-        w.hull([(42, 37, side*6), (51,37,side*6), (52,93,side*7),
-                (41,93,side*7), (44,38,side*12.7), (48,38,side*13.2),
-                (49,92,side*13.8), (43,92,side*12.7)],
-               steel, bevel=.003, edge=trim)
-        w.rect(46.8, 42, 48.8, 91, 1.2, '#b8b6ae', x=side*13.4, bevel=.0015)
-    rod((42,24,0),(42,40,0),.65,1.35,gun)
-    rod((49,29,8),(49,41,8),1,1.45,dark)
-    rod((49,29,-8),(49,41,-8),1,1.45,dark)
-    part('Axial steel dividers and valve stems')
+        def side_rail(u0,u1,v0,v1,x0,x1,color,mat='steel'):
+            w.plate([(u0,v0+2),(u0+1,v0),(u1,v0),(u1,v1-2),(u1-1,v1),(u0,v1)],
+                    x1-x0,color,mat=mat,x=side*(x0+x1)/2,bevel=.21,rim=trim if color==steel else None)
+        side_rail(45,55,45,95,8,13,gun)
+        side_rail(47.2,52.8,47,94,12,13.7,hot,light)
+        for u in (45.3,52.3):
+            side_rail(u,u+2.4,44,95,10,14.4,steel)
+        for v in (49,59,69,79,89):
+            w.plate([(46,v),(54,v+2),(54,v+5.5),(46,v+3.5)],2.7,purple,
+                    x=side*13.4,bevel=.23,rim=purple_light)
+        rod((50+side*21,43,0),(50+side*21,95,0),2.7,2.7,purple,n=10)
+    part('Slotted power rails and insulated central spine')
 
     # Turned, colored ribs are a true stepped profile, including the narrow
     # groove floor. Each canister has a wider cap and shoulder above its ribs.
     def cartridge(u, x, top, radius):
         n = 10
-        rows = [(top, radius*.62, groove), (top+.8,radius*.93,brass),
-                (top+2,radius*1.06,brassy)]
-        v = top + 3.5
-        while v < 90.3:
-            rows.extend([(v, radius, brassy), (v+.35,radius*.97,groove),
-                         (v+1.85,radius*.97,groove), (v+2.15,radius,brass)])
-            v += 5
-        rows.extend([(92.6,radius,brass), (93.7,radius*1.06,brassy),
-                     (95,radius*.95,groove)])
+        rows = [(top,radius*.76,dark),(top+1,radius*1.03,steel),
+                (top+3,radius*1.03,gun),(top+4,radius*.91,brass)]
+        for i in range(9):
+            v = top + 5 + 4.45*i
+            rows.extend([(v,radius,brassy),(v+1,radius,brass),
+                         (v+3,radius*.97,groove),(v+3.5,radius*.88,groove)])
+        rows.extend([(89.6,radius*.88,gun),(90,radius*1.04,steel),
+                     (93,radius*1.04,dark),(95,radius,groove)])
         verts, faces, cols = [], [], []
         for v, r, c in rows:
             for i in range(n):
@@ -132,71 +135,128 @@ def model(K, A, shell, part, w):
         faces += [list(range(n-1,-1,-1)),list(range((len(rows)-1)*n,len(rows)*n))]
         cols += [brass,groove]
         K.R.closed_solid(verts,faces,cols,'gold','none',False)
-        rod((u,top-4,x),(u,top,x),radius*.28,radius*.44,dark)
-        rod((u,top-5.5,x),(u,top-2,x),radius*.18,radius*.21,steel,n=8)
+    for x in (-8,8):
+        for u in (32.5,41.5,58.5,67.5):
+            cartridge(u, x, 45, 4.55)
+    part('Twin banks of copper windings in silver end ferrules')
 
-    for x in (-7.2, 7.2):
-        cartridge(33, x, 42, 4.3)
-        cartridge(41, x, 36, 5)
-        cartridge(57, x, 43, 5.0)
-        cartridge(67, x, 40, 4.8)
-    cartridge(29.8,0,42,3.4)
-    cartridge(71.3,0,42,3.4)
-    part('Ribbed brass cartridge bank')
+    # The split yoke ties all three rotating arms into a single solid flange.
+    oval_profile([(36,50,18,13),(40,50,25,18),(45,50,26,19),(48,50,23,16)],gun,count=20)
+    oval_profile([(39.8,50,24,17),(40.6,50,26.4,19.2),(43.6,50,26.4,19.2),
+                  (44.4,50,25.6,18.2)],steel,count=20)
+    oval_profile([(45.3,50,25.9,18.8),(46.8,50,24.4,17.4)],brass,'gold',20)
+    part('Cast front yoke and copper gasket')
 
-    # The top bore is capped by a thick annular collar, with an actual
-    # dark sunken aperture and reinforced sleeve at the bottom.
-    rod((58,43,0),(58,35,0),5.2,5.4,gun,n=10)
-    rod((58,36,0),(60.6,4.6,0),4.0,3.2,gun,n=12)
-    for t in range(5):
-        v = 7 + 5.6*t
-        u = 60.6 - (v-4.6)*2.6/31.4
-        rod((u,v,0),(u-.11,v+1.4,0),3.9,4.05,purple,n=12)
-    rod((60.7,4.9,0),(61,0.5,0),5.1,4.6,dark,n=16)
-    rod((61,1.7,0),(61,.35,0),4.3,4.3,purple,n=16)
-    rod((61,1.4,0),(61,-9,0),4.75,5.4,gun,n=16)
-    for v in [-1.2,-3.3,-5.4]:
-        rod((61,v,0),(61,v-.85,0),5.6,5.65,brass,n=16)
-    rod((61,-7,0),(61,-10,0),5.75,8.5,purple_light,n=16)
-    rod((61,-10,0),(61,-14,0),8.4,8.0,dark,n=16)
-    K.torus(p(61,-14,0),(0,1,0),d(6.7),d(1.35),purple_light,count=16,segments=8)
-    K.torus(p(61,-14,0),(0,1,0),d(4.5),d(.57),brassy,count=16,segments=6)
-    K.ball(p(61,-14.2,0),(d(3.85),d(1.55),d(3.85)),'#ae9aff',mat='glow_violet')
-    for i in range(3):
-        a=i*math.tau/3
-        def shoe(v,r,t):
-            return p(61+r*math.cos(a)-t*math.sin(a),v,r*math.sin(a)+t*math.cos(a))
-        def jaw(rows,col):
-            K.solid([[shoe(v,r+u*h,t*b) for u,t in
-                [(-1,-.6),(-.65,-1),(.65,-1),(1,-.6),(1,.6),(.65,1),(-.65,1),(-1,.6)]]
-                for v,r,h,b in rows],[col],mat='steel')
-        jaw([(-8,6,.9,2),(-11,8,1.8,3),(-17,9.4,1.65,2.4),
-             (-20,8.5,1.5,2.3),(-22,7.4,1.2,1.65)],purple)
-        jaw([(-16.8,9.45,1.7,2.47),(-18.2,9.05,1.8,2.55)],brassy)
-        K.rod(shoe(-12,9.5,0),shoe(-16.8,11,0),d(.62),d(.47),trim,mat='steel',segments=8)
-    part('Triangular field emitter and ceramic shoes')
+    def radial(angle):
+        c,s=math.cos(angle),math.sin(angle)
+        return lambda v,r,t=0: p(50+r*c-t*s,v,r*s+t*c)
 
-    # Angled T grip has the original two struts and lower return, all
-    # touching the same cast bracket. No artificial symmetry in elevation.
-    x = 0
-    path([(2.5,37,x),(24.8,12,x)],[2.0,2.0],gun)
-    path([(7.5,31.7,x),(26.5,52,x),(30,52,x)],[1.6,1.85,2.0],gun)
-    path([(16,22,x),(31,39.6,x)],[1.8,2.2],gun)
-    path([(14,39.3,x),(19,45.7,x),(24.5,52,x)],[1.9,1.7,1.75],purple)
-    for a,b in [((4,35.5,x),(22,15.6,x))]:
-        rod(a,b,1.05,1.1,purple_light,n=8)
-    rod((27,51,0),(31.2,51,0),2.6,2.6,dark)
-    path([(65,18,0),(69,25,0),(77,39,0),(73,44,0)],
-         [2.3,2.4,2.25,1.8],gun)
-    rod((64,18,0),(66,21.5,0),2.8,2.7,purple)
-    rod((75,40,0),(77.2,39,0),2.7,2.5,purple_light)
-    path([(69.7,26,0.15),(74.5,34.7,.15)],1.1,purple_light)
-    part('Open angled charging handles and hinged struts')
+    def shaft(a,b,ra,rb,col,mat='steel',n=10,rim=None):
+        K.rod(a,b,d(ra),d(rb),col,mat=mat,segments=n,bevel=.0022,edge=rim)
+
+    def drum(v1,v2,r1,r2,col,mat='steel',n=20,rim=None):
+        shaft(p(50,v1),p(50,v2),r1,r2,col,mat,n,rim)
+
+    # A bright chamber behind a recessed lens. Light can be seen between
+    # the three long braces as well as directly through the mouth of the cage.
+    drum(38,32,17.8,15,steel,rim=trim)
+    drum(33,29.5,15.5,14,dark)
+    drum(31,9,10.6,9.8,hot,light)
+    for v in (29,24,19,14):
+        drum(v+1.1,v-.8,11.7,11.4,groove,'gold',rim=brassy)
+    for i in range(6):
+        q=radial(math.radians(22+60*i))
+        K.hullp([q(v,r,t) for v,r0 in [(31,12),(10,10.8)]
+                 for r in (r0-1.3,r0+1.6) for t in (-1.65,1.65)],
+                purple,bevel=.004,edge=purple_light)
+    drum(11.5,8,13,13.6,gun,rim=steel)
+    drum(8.1,5.6,12.7,11.4,steel,rim=trim)
+    drum(5.8,3.4,11.1,10.2,dark)
+    K.torus(p(50,3.5),(0,1,0),d(9.8),d(1.05),brass,mat='gold',count=20)
+    K.torus(p(50,3.25),(0,1,0),d(7.5),d(.64),hot,mat=light,count=20)
+    K.ball(p(50,3.4),(d(6.2),d(2.4),d(6.2)),hot,mat=light)
+    part('Amber induction chamber, cage and concentric focussing lens')
+
+    # Each pole has an articulated heel, a gusseted elbow and a hydraulic
+    # stay. The flared T ends wrap around the aperture, leaving an open bore.
+    for i,angle in enumerate((48,168,288)):
+        q=radial(math.radians(angle))
+        def beam(rows,colors):
+            cross=[(-1,-.68),(-.66,-1),(.66,-1),(1,-.68),
+                   (1,.68),(.66,1),(-.66,1),(-1,.68)]
+            K.solid([[q(v,r+a*h,t*b) for a,t in cross] for v,r,h,b in rows],
+                    colors,mat='steel')
+
+        def pivot(v,r,radius,width):
+            shaft(q(v,r,-width),q(v,r,width),radius,radius,gun,n=12,rim=steel)
+            for sign in (-1,1):
+                shaft(q(v,r,sign*(width-.2)),q(v,r,sign*(width+.8)),
+                      radius*.72,radius*.62,brass,'gold',8)
+                shaft(q(v,r,sign*(width+.6)),q(v,r,sign*(width+1.1)),
+                      radius*.39,radius*.39,dark,n=6)
+
+        # A cast socket follows the oval flange and reaches the pivot pin.
+        heel=23.7 if i==1 else 19.3
+        beam([(47,heel-3,4.2,6),(41,heel,5.3,6.3),(35,heel+2,4.5,5),
+              (31,heel+3,2.5,3.9)],[dark,purple_light,purple,gun,gun,purple,steel,dark])
+        pivot(35,heel+2,4.8,6.4)
+        beam([(36,heel+2,3.6,3.7),(30,heel+4,4.1,4.2),
+              (14,34,3.3,3.5),(5,36.4,3.5,3.8),
+              (0,36.2,3.3,3.7),(-13,31.6,2.6,3.4)],
+             [gun,steel,'#a19d92',purple_light,purple,purple_light,'#a19d92',steel])
+        beam([(31,heel+3,4.5,4.4),(26,heel+5.7,4.3,4.4)],
+             [dark,groove,brassy,orange,orange,groove,brassy,groove])
+        pivot(4,36.5,4.1,4.5)
+        shaft(q(33,13),q(19,18),3.1,2.6,dark,rim=steel)
+        shaft(q(21,17.2),q(17,18.7),3.2,3.1,brass,'gold')
+        shaft(q(18,18.3),q(-6,30.5),1.6,1.6,trim,n=8)
+        shaft(q(-4,29.6),q(-9,33.8),2.7,3.2,gun,n=8,rim=purple_light)
+        # Strain-relieved feed curls behind the piston, recessed inside the arm.
+        cable=[q(42,heel-1,4),q(34,heel-1,6),q(25,heel+1,6.7),
+               q(16,27,6.5),q(8,32,5.2),q(4,36,3.9)]
+        K.sweep(cable,d(1.18),black,mat='rubber',segments=7)
+        part(('Starboard','Lower','Port')[i]+' pivot arm, ram and return hose')
+
+        # The broad shoes curve in both radius and rake. Their inlaid strips
+        # face the lens, with a thin leading edge showing in side view.
+        def pad(width,v0,v1,ri,ro,cols,material='steel'):
+            rows=[]
+            for t in (-1,-.88,-.5,0,.5,.88,1):
+                f=abs(t)
+                edge=max(0,(f-.88)/.12)
+                r=-(t*t)*2.65
+                row=[(v0+1.1+edge,ri),(v0+edge,ri+1),(v0+edge,ro-1),
+                     (v0+1+edge,ro),(v1-1-edge,ro),(v1-edge,ro-1),
+                     (v1-edge,ri+1),(v1-1-edge,ri)]
+                rows.append([q(v+f*f*1.7,rr+r+.32*(v-v0),width*t) for v,rr in row])
+            K.solid(rows,cols,mat=material)
+        pad(13,-22,-10,24.8,31.4,[steel,gun,steel,purple,gun,dark,steel,dark])
+        pad(11.8,-21.3,-15.5,23.2,26.6,[brassy,orange,brass,groove],'gold')
+        pad(11.3,-20,-12.5,30.0,34,[purple,gun,steel,gun,dark,gun,steel,gun])
+        # An inset bar runs across the curved outer face between two lugs.
+        # Its two ends disappear into the shoe, clear of the piston.
+        def brow(v,t,lift):
+            f=t/11.3
+            return q(v+f*f*1.7,34+.32*(v+20)-f*f*2.65+lift,t)
+        for a,b in [(-9,-5.4),(-4,4),(5.4,9)]:
+            K.hullp([brow(v,t,h) for v in (-17.45,-15.15)
+                     for t in (a,b) for h in (-1.1,.58)],
+                    orange if a==-4 else black,mat='gold' if a==-4 else 'rubber',bevel=.002)
+        for t in (-8,0,8):
+            r=28.1-t*t*.014
+            v=-22.6+t*t*.009
+            shaft(q(-20,r,t),q(v,r,t),1.95,1.85,steel,n=8)
+            shaft(q(v+.15,r,t),q(v-.27,r,t),1.28,1.07,
+                  hot if t==0 else dark,light if t==0 else 'steel',8)
+        part(('Starboard','Lower','Port')[i]+' curved induction shoe and copper contact')
+
 
     # The stepped lower violet axle lies diagonally through the receiver
     # thickness, as indicated by the concentric ellipse in the source.
-    center = p(60,125,-3)
-    drive = Vector((.72,0,-.694)).normalized()
+    center = p(55,119,-2)
+    # Put the spindle and hose on the outside, away from the shooter's
+    # cheek. The shallow gauge faces the operator and the support handle.
+    drive = Vector((-.985,0,-.173)).normalized()
     vertical = Vector((0,1,0))
     radial = drive.cross(vertical)
     def axle(t0,t1,r0,r1,col,n=20,mat='steel'):
@@ -218,23 +278,34 @@ def model(K, A, shell, part, w):
     axle(13.7,16.7,14.5,10.2,purple_light)
     axle(16.7,18.5,8.8,7.2,gun)
     axle(18,23,7.0,5.3,gun,n=16)
-    axle(22.5,49,4.6,4.6,purple,n=16)
-    axle(48,51,5.8,5.8,dark,n=16)
-    axle(51,54,5.8,4.9,purple_light,n=16)
-    for t in (25,45,49):
-        axle(t,t+1.2,4.9,4.9,gun,n=16)
+    axle(22.5,33,4.6,4.6,purple,n=16)
+    axle(31,34,5.8,5.8,dark,n=16)
+    axle(34,36,5.8,4.9,purple_light,n=16)
+    for t in (24,28):
+        axle(t,t+1.2,4.9,4.9,brass,n=16,mat='gold')
     K.torus(center+drive*d(10.1),drive,d(14.1),d(.65),purple_light,count=24,segments=6)
     # Recess the end behind its metal rim.
-    axle(53.8,54.15,2.8,2.8,black,n=16,mat='rubber')
-    part('Concentric rotary drive and long output spindle')
+    axle(35.8,36.35,3.2,3.2,black,n=16,mat='rubber')
+    K.sweep([center+drive*d(35),center+drive*d(39),p(62,118,-43),p(63,115,-45),
+             p(65,111,-45),p(66,107,-42),p(67,103,-33),p(67,102,-19),p(67,102,-8)],
+            d(2.2),black,mat='rubber',segments=9,hint=(0,0,1))
+    shaft(p(67,102,-9),p(67,102,-17),3.5,3,brass,'gold')
+    part('Concentric rotary drive, spindle and insulated return line')
 
     # Rear opposite face is a functional return bearing; the grip root joins
     # it and the flange, protecting the free opening below the cast cradle.
     axle(-16,-13.4,10,12,steel,n=20)
-    axle(-17.5,-16,8.4,10,gun,n=18)
-    axle(-19,-17.5,5.2,8.1,purple_light,n=16)
-    K.torus(center-drive*d(19),drive,d(4.1),d(.7),dark,count=16,segments=6)
-    part('Opposed sealed bearing')
+    axle(-18,-16,10,10,gun,n=20)
+    axle(-19,-17.8,9.4,9.4,brass,n=20,mat='gold')
+    axle(-19.6,-18.8,8.5,8.9,dark,n=20)
+    K.torus(center-drive*d(19.6),drive,d(6.6),d(.7),hot,mat=light,count=20,segments=6)
+    axle(-20.8,-19,4.6,5.1,purple_light,n=12)
+    axle(-21.2,-20,2.8,2.9,gun,n=6)
+    for j in range(6):
+        a=j*math.tau/6
+        q=center+d(13.5)*(math.cos(a)*vertical+math.sin(a)*radial)
+        shaft(q-drive*d(10),q-drive*d(13.5),1.3,1,steel,n=6,rim=trim)
+    part('Opposed sealed bearing and illuminated state indicator')
 
     # Curved, closed stock loop: contoured cast handle with a complete
     # interior return and a compact, rubberized palm saddle at the art grip.
