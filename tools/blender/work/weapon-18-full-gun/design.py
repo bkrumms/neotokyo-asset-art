@@ -1,4 +1,4 @@
-# Gravity Gun, weapon/18. 1.72 m end to end. The 106 x 159 icon puts
+# Gravity Gun, weapon/18. 1.46 m end to end. The 106 x 159 icon puts
 # the rear palm at (26.5,140.1). Reinterpret the cropped T brace as one of
 # three articulated poles. Preserve the ribbed brass, diagonal rotary housing
 # and the return of the heel loop from the right-hand Grok view.
@@ -9,18 +9,29 @@
 # Hinge yoke              44         50           26             19
 # Coil cassette           70         50           22             14
 # Cast rear flange       101         50           28             15
-# Rotary gearbox         119         55           18             19
+# Rotary gearbox         115         53           18             19
 # Heel / back closure    158          7            6              6
 
 import math
 import json
-from mathutils import Vector
+from mathutils import Matrix, Vector
 
 COVERS = None
 
 
-def model(K, A, shell, part, w):
+def model(K, A, shell, emit, w):
+    # Keep the original pixel-space construction and scale the finished
+    # meshes (including bevels) about the trigger socket at the origin.
     w.s = 1.51 / w.art.h
+    scale = .85
+    resize = Matrix.Scale(scale, 4)
+
+    def part(label):
+        obj = emit(label)
+        obj.data.transform(resize)
+        obj.data.update()
+        return obj
+
     gun = '#3c4050'
     dark = '#242431'
     steel = '#827d78'
@@ -81,18 +92,6 @@ def model(K, A, shell, part, w):
                    '#817e76',bevel=.002,edge='#aaa59d')
     receiver=part('Cast receiver and flanged cartridge cradle')
     receiver['gunPose']='gravity'
-    receiver['supportPoint']=json.dumps(list(p(26.5,104.5,15)))
-    # Left hand on a rubber side handle with twin pinned dogleg mounts.
-    for v in [93,116]:
-        path([(40,v,6),(36,v,12),(30,v,15),(26.5,v,15)],
-             [4.4,3.7,2.7,2.7],gun,n=8)
-        rod((37,v,8),(37,v,16),4.2,3.4,steel,n=8)
-        rod((37,v,15.5),(37,v,16.8),2.1,2.1,brass,n=8)
-        rod((26.5,v-1.6,15),(26.5,v+1.6,15),4.2,4.2,purple_light,n=10)
-    rod((26.5,94,15),(26.5,115,15),3.55,3.55,black,mat='rubber')
-    for v in [96,99,102,105,108,111,113]:
-        rod((26.5,v,15),(26.5,v+.68,15),3.82,3.82,gun,n=10)
-    part('Pinned port grip and rubber sleeve')
 
     # A split bank exposes the hot rail on both sides. Anchor the rails and
     # the tension rods in both castings so none of the coil ends hang free.
@@ -179,7 +178,9 @@ def model(K, A, shell, part, w):
 
     # Each pole has an articulated heel, a gusseted elbow and a hydraulic
     # stay. The flared T ends wrap around the aperture, leaving an open bore.
-    for i,angle in enumerate((48,168,288)):
+    # Clock the widest claw toward the handle, preserving the overall
+    # width after moving the spindle to the other side.
+    for i,angle in enumerate((72,192,312)):
         q=radial(math.radians(angle))
         def beam(rows,colors):
             cross=[(-1,-.68),(-.66,-1),(.66,-1),(1,-.68),
@@ -251,12 +252,12 @@ def model(K, A, shell, part, w):
         part(('Starboard','Lower','Port')[i]+' curved induction shoe and copper contact')
 
 
-    # The stepped lower violet axle lies diagonally through the receiver
-    # thickness, as indicated by the concentric ellipse in the source.
-    center = p(55,119,-2)
-    # Put the spindle and hose on the outside, away from the shooter's
-    # cheek. The shallow gauge faces the operator and the support handle.
-    drive = Vector((-.985,0,-.173)).normalized()
+    # The gearbox spindle doubles as a left-hand grip. Aim the index
+    # finger end of the palm at the inboard collar, along the spindle.
+    center = p(53,115,0)
+    drive = Vector((1,0,.12)).normalized()
+    receiver['supportPoint'] = json.dumps(list((center+drive*d(32))*scale))
+    receiver['supportAxis'] = json.dumps(list(-drive))
     vertical = Vector((0,1,0))
     radial = drive.cross(vertical)
     def axle(t0,t1,r0,r1,col,n=20,mat='steel'):
@@ -277,20 +278,20 @@ def model(K, A, shell, part, w):
     axle(10,13.7,14.5,14.5,purple)
     axle(13.7,16.7,14.5,10.2,purple_light)
     axle(16.7,18.5,8.8,7.2,gun)
-    axle(18,23,7.0,5.3,gun,n=16)
-    axle(22.5,33,4.6,4.6,purple,n=16)
-    axle(31,34,5.8,5.8,dark,n=16)
-    axle(34,36,5.8,4.9,purple_light,n=16)
-    for t in (24,28):
-        axle(t,t+1.2,4.9,4.9,brass,n=16,mat='gold')
     K.torus(center+drive*d(10.1),drive,d(14.1),d(.65),purple_light,count=24,segments=6)
-    # Recess the end behind its metal rim.
-    axle(35.8,36.35,3.2,3.2,black,n=16,mat='rubber')
-    K.sweep([center+drive*d(35),center+drive*d(39),p(62,118,-43),p(63,115,-45),
-             p(65,111,-45),p(66,107,-42),p(67,103,-33),p(67,102,-19),p(67,102,-8)],
-            d(2.2),black,mat='rubber',segments=9,hint=(0,0,1))
-    shaft(p(67,102,-9),p(67,102,-17),3.5,3,brass,'gold')
-    part('Concentric rotary drive, spindle and insulated return line')
+    axle(18,20,7.2,6.6,brass,n=16,mat='gold')
+    part('Concentric rotary drive and grip mount')
+
+    # 19 cm clear between the two flared stops. Keep the grip free of
+    # hoses so that the thumb can close against the rubber sleeve.
+    axle(19.7,44.3,4.6,4.6,black,n=16,mat='rubber')
+    for t in (21,24.5,28,31.5,35,38.5,42):
+        axle(t,t+.95,4.85,4.85,gun,n=16,mat='rubber')
+    axle(44,44.9,6.25,6.6,brass,n=16,mat='gold')
+    axle(44.8,46.816,6.6,5.25,purple_light,n=16)
+    axle(46.7,46.966,4.0,4.0,dark,n=16)
+    axle(46.9,47.15,2.5,2.5,steel,n=6)
+    part('Left transverse handle, ribbed sleeve and flared end stop')
 
     # Rear opposite face is a functional return bearing; the grip root joins
     # it and the flange, protecting the free opening below the cast cradle.
